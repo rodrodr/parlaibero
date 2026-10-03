@@ -9,7 +9,7 @@ const LANGS = ['es', 'en', 'pt'] as const;
 const HTML_LANG = { es: 'es', en: 'en', pt: 'pt-BR' } as const;
 const paises = JSON.parse(readFileSync(new URL('../src/data/paises.json', import.meta.url), 'utf8')) as { iso: string }[];
 // La ficha de prueba es la primera de los datos: si cambia el orden, sigue habiendo una.
-const RUTAS = ['', 'paises/', `paises/${paises[0].iso}/`, 'metodologia/', 'usar/', 'instituciones/', 'explorador/'];
+const RUTAS = ['', 'paises/', `paises/${paises[0].iso}/`, 'metodologia/', 'usar/', 'instituciones/', 'explorador/', 'herramientas/', 'herramientas/skills/'];
 
 test.use({ viewport: { width: 360, height: 740 } });
 

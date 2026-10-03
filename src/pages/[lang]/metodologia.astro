@@ -325,6 +325,7 @@ const avisoIdioma = lang === 'es' ? null : t(lang, `comun.idioma.aviso.${lang}`)
         <section class="apartado" id={id(9)} aria-labelledby={`${id(9)}-t`} style={`view-timeline-name: --${id(9)}`}>
           <h2 id={`${id(9)}-t`} set:html={t(lang, 'metodologia.9.titulo')} />
           <Fragment set:html={parrafos(9, 0)} />
+          <p set:html={remata(tEnlaces(lang, 'metodologia.9.codigo', [url(lang, PAGINAS.herramientas)]))} />
           <p class="pruebelo" set:html={pruebelo(9)} />
         </section>
 

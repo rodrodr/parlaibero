@@ -1,0 +1,72 @@
+---
+/**
+ * La llegada de un término a cada cámara (página «Herramientas», ejemplo 4): una fila por cámara, ordenadas por el año
+ * de su primera aparición, con un punto en ese año. Lo mide el propio MCP (`llegada.json`, que escribe
+ * `diaries/scripts/exportar_sitio.py` desde `bloques/ejemplos_mcp.json`, puerta 9).
+ *  · HTML y no SVG: cada año es una cifra envuelta (`llegada.<iso>.anio`) que `audit-cifras.mjs` recalcula desde los
+ *    datos, y la lista se lee igual con lector de pantalla que a la vista.
+ *  · Sin marcas numeradas en el eje: el año va junto a su punto; las rayas de cada lustro son solo guía.
+ *  · Un solo color, el del dato. No ordena países: el orden es el del calendario.
+ */
+import LLEGADA from '../data/llegada.json';
+import { pais, fmt } from '../lib/cifras';
+import { t } from '../lib/i18n';
+import type { Lang } from '../lib/idiomas';
+
+interface Props { lang: Lang; id?: string }
+const { lang, id = 'llegada' } = Astro.props;
+
+const nombre = (iso: string) => {
+  const p = pais(iso);
+  if (!p) throw new Error(`llegada.json trae «${iso}», que no es una de las cámaras del sitio.`);
+  return p.nombre[lang];
+};
+const filas = [...LLEGADA.paises].sort((a, b) => a.anio - b.anio || nombre(a.iso).localeCompare(nombre(b.iso), lang));
+const lo = Math.floor((filas[0].anio - 1) / 5) * 5;
+const hi = Math.ceil((filas[filas.length - 1].anio + 1) / 5) * 5;
+const x = (a: number) => ((a - lo) / (hi - lo)) * 100;
+const lustros = Array.from({ length: (hi - lo) / 5 + 1 }, (_, i) => x(lo + 5 * i));
+---
+<figure class="llegada" id={id} aria-labelledby={`${id}-t`}>
+  <figcaption id={`${id}-t`} class="ll-titulo" set:html={t(lang, 'herramientas.ej4.fig.titulo')} />
+  <p class="ll-cabeza" aria-hidden="true">
+    <span set:html={t(lang, 'herramientas.ej4.fig.col.camara')} />
+    <span set:html={t(lang, 'herramientas.ej4.fig.col.anio')} />
+  </p>
+  <ol class="ll-filas" role="list">
+    {filas.map((f) => (
+      <li class="ll-fila">
+        <span class="ll-pais">{nombre(f.iso)}</span>
+        <span class="ll-pista">
+          {lustros.map((p) => <span class="ll-lustro" style={`left: ${p}%`} aria-hidden="true" />)}
+          <span class:list={['ll-marca', { izquierda: x(f.anio) > 82 }]} style={`left: ${x(f.anio)}%`}>
+            <span class="ll-punto" aria-hidden="true" />
+            <span class="ll-anio mono" set:html={fmt.dato(f.anio, String(f.anio), `llegada.${f.iso}.anio`)} />
+          </span>
+        </span>
+      </li>
+    ))}
+  </ol>
+  <p class="nota ll-nota" set:html={t(lang, 'herramientas.ej4.fig.nota')} />
+</figure>
+
+<style>
+  .llegada { margin: clamp(1.5rem, 3vw, 2.5rem) 0 0; max-width: 46rem; }
+  .ll-titulo { font: 700 var(--fs-small)/1.3 var(--display); margin-bottom: .9rem; color: var(--ink); }
+  .ll-cabeza, .ll-fila { display: grid; grid-template-columns: minmax(7.5rem, 11rem) 1fr; gap: 0 1rem; align-items: center; }
+  .ll-cabeza { margin: 0 0 .35rem; max-width: none; font: 600 .72rem/1.2 var(--display); letter-spacing: .02em; color: var(--mute); text-transform: uppercase; }
+  .ll-filas { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hair); }
+  .ll-fila { min-height: 1.9rem; border-bottom: 1px solid var(--hair); }
+  .ll-pais { font: 500 .86rem/1.2 var(--display); color: var(--ink); }
+  .ll-pista { position: relative; height: 1.9rem; }
+  .ll-lustro { position: absolute; top: .3rem; bottom: .3rem; width: 0; border-left: 1px dashed var(--hair); }
+  .ll-marca { position: absolute; top: 50%; display: flex; align-items: center; gap: .45rem; transform: translate(-5px, -50%); white-space: nowrap; }
+  .ll-marca.izquierda { flex-direction: row-reverse; transform: translate(calc(-100% + 5px), -50%); }
+  .ll-punto { width: 10px; height: 10px; border-radius: 50%; background: var(--dato); box-shadow: 0 0 0 2px var(--bg); flex: none; }
+  .ll-anio { font: 500 .8rem/1 var(--mono); color: var(--ink-2); }
+  .ll-nota { margin-top: .8rem; }
+  @media (max-width: 30rem) {
+    .ll-cabeza, .ll-fila { grid-template-columns: 6.5rem 1fr; gap: 0 .6rem; }
+    .ll-pais { font-size: .78rem; }
+  }
+</style>

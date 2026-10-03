@@ -268,6 +268,8 @@ function esperados() {
   const columnas = Object.fromEntries(leeJson('src/data/columnas.json').map((c) => [c.nombre, c]));
   // BORRADOR (rama `portada-rotativa`): las series de la apertura rotativa. Si los ficheros no están, la familia no existe.
   const TERMINOS = existsSync(join(RAIZ, 'src/data/terminos.json')) ? leeJson('src/data/terminos.json') : null;
+  // Página «Herramientas» (2026-10-03): la primera aparición de un término por cámara, medida por el MCP.
+  const LLEGADA = existsSync(join(RAIZ, 'src/data/llegada.json')) ? Object.fromEntries(leeJson('src/data/llegada.json').paises.map((x) => [x.iso, x])) : null;
   const fFila = join(RAIZ, 'src/data/fila_ejemplo.json');
   // `{ iso, texto_truncado, celdas: [{ columna, valor }] }` → columna → valor.
   const fila = existsSync(fFila) ? Object.fromEntries((leeJson('src/data/fila_ejemplo.json').celdas ?? []).map((c) => [c.columna, c.valor])) : null;
@@ -325,6 +327,7 @@ function esperados() {
     let m;
     if ((m = k.match(/^pais\.([a-z]{2})\.(.+)$/))) return paises[m[1]] ? dePais(paises[m[1]], m[2]) : null;
     if ((m = k.match(/^anual\.([a-z]{2})\.(\d{4})\.(ses|hab)$/))) return anual[m[1]] ? { v: deSerie(m[1], m[3], Number(m[2])), t: 'int' } : null;
+    if ((m = k.match(/^llegada\.([a-z]{2})\.anio$/))) return LLEGADA?.[m[1]] ? { v: LLEGADA[m[1]].anio, t: 'year' } : null;
     if ((m = k.match(/^anual\.([a-z]{2})\.hab\.max$/))) {
       const p = paises[m[1]];
       if (!p || !anual[m[1]]) return null;
@@ -608,7 +611,7 @@ function main() {
       nDatos++;
       const k = d.attrs['data-k'];
       if (!k) { falla(rel, `<data> sin data-k: «${textoDe(d)}»`); continue; }
-      const familia = k in cifras ? 'cifras.json' : /^pais\./.test(k) ? 'paises.json' : /^anual\./.test(k) ? 'anual.json' : /^evento\./.test(k) ? 'eventos.json' : /^columna\./.test(k) ? 'columnas.json' : /^termino\./.test(k) ? 'terminos.json (borrador)' : 'de componente';
+      const familia = k in cifras ? 'cifras.json' : /^pais\./.test(k) ? 'paises.json' : /^anual\./.test(k) ? 'anual.json' : /^evento\./.test(k) ? 'eventos.json' : /^columna\./.test(k) ? 'columnas.json' : /^termino\./.test(k) ? 'terminos.json (borrador)' : /^llegada\./.test(k) ? 'llegada.json' : 'de componente';
       familias.set(familia, (familias.get(familia) ?? 0) + 1);
       const e = esperado(k), visto = d.attrs.value ?? '', texto = textoDe(d);
       if (!e) { falla(rel, `<data data-k="${k}">: clave sin procedencia conocida («${texto}»)`); continue; }

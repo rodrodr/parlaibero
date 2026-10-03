@@ -38,6 +38,23 @@
 - Tipografía y literales: uso apóstrofo recto (chamber's, speaker's) porque así están la frase fija de la base y el aviso aprobado comun.idioma.aviso.en; en usar.paquete.texto «LÉAME (`README`)» queda en «README» a secas, con lo que el inglés tiene un literal de código menos que el español; y en metodologia.2.p2 «reconoció las páginas» se explicita como «recognized the text of».
 
 
+
+## Puntos nuevos para el revisor (2026-10-03 · página «Herramientas» y retirada del formulario)
+
+1. «Ask the data from an AI assistant» (título de la sección) es más idiomático como «Ask the data through an AI assistant»; decida el revisor.
+2. «instruction sets (skills)»: si el lector anglófono técnico espera solo «skills», puede quedar «Claude Code skills».
+3. ej1: la pregunta se reformuló («When does the plenary in Peru talk about…») para no traducir el nombre propio de la cámara ni usar «Congress» como genérico (glosario).
+4. ej3: las palabras que resuelven `ej3.con` y `ej3.sin` son españolas (votación, mujeres…); en inglés quizá convenga glosarlas entre paréntesis en la Puerta 4.
+5. Retirada del formulario: se quitó «no form»/«with a form» en Inicio, Usar, Metodología e Instituciones, y desapareció el paso «Before you click».
+
+
+## Puntos nuevos para el revisor (2026-10-03 · subpágina «El método, paso a paso», §10)
+
+1. «instruction sets» traduce «instrucciones» (los skills); en la página «Tools» ya dice «instruction sets (skills)».
+2. Los títulos de los pasos van en imperativo («Clean», «Link», «Align»), como el original en infinitivo de lectura.
+3. «a chamber's Record» por «un Diario de sesiones», según el glosario (Diario = Record).
+4. `skills.empezar.doc` añade «(in Spanish)»: la documentación técnica solo existe en español.
+
 ## Glosario
 
 > [es] **Cámara.** La cámara baja o única de cada país, que es la que cubre la base. Decimos «cámara» para las {{corpus.n|letra}}, se llamen congreso, asamblea o cámara de diputados. El Senado no entra.
@@ -152,13 +169,9 @@
 <!-- glosario.explorador -->
 **Explorer.** The page that opens a country's file in your browser so that you can search, filter, and export. It opens one country at a time.
 
-> [es] **Formulario de descarga.** Lo que Harvard Dataverse pide antes de descargar: nombre, correo, institución, cargo y uso previsto.
-<!-- glosario.formulario -->
-**Download form.** What Harvard Dataverse asks for before you download: name, email, institution, position, and intended use.
-
-> [es] **Datos de la figura.** El CSV, el Excel y el LÉAME de una figura. Son agregados y se descargan sin formulario.
+> [es] **Datos de la figura.** El CSV, el Excel y el LÉAME de una figura. Son agregados.
 <!-- glosario.datos_figura -->
-**Figure data.** The CSV, the Excel file, and the README of a figure. These are aggregate data and are downloaded with no form.
+**Figure data.** The CSV, the Excel file, and the README of a figure. These are aggregate data.
 
 > [es] **Pregunta sin dueño.** Lo que la base no trae anotado y alguien tendría que construir: tema, tono, posición, voto.
 <!-- glosario.sin_dueno -->
@@ -239,14 +252,6 @@ It opens in your browser; nothing leaves your computer.
 <!-- comun.fija.explorador -->
 The explorer opens one country at a time, is in Spanish only today, and requires a recent browser.
 
-> [es] Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
-<!-- comun.fija.formulario -->
-Before you download, Harvard Dataverse will ask for your name, email, institution, position, and intended use.
-
-> [es] Nos gustaría conocer a quienes usan los datos, saber para qué les sirven y poder seguir en contacto.
-<!-- comun.fija.formulario.motivo -->
-We would like to know who uses the data and what for, and to stay in touch.
-
 > [es] Edición derivada para investigación: ante cualquier discrepancia, vale el Diario de su cámara.
 <!-- comun.fija.diario -->
 Derived edition for research: in case of any discrepancy, your chamber's Record prevails.
@@ -279,9 +284,9 @@ The shade shows how much material there is, not how much debate.
 <!-- comun.fija.novalida -->
 That they are here does not validate their content.
 
-> [es] Sin formulario: son datos agregados.
+> [es] Son datos agregados.
 <!-- comun.fija.sin_formulario -->
-No form: these are aggregate data.
+These are aggregate data.
 
 > [es] Faltan {{ausentes.n|letra}} países. Conviene decir por qué.
 <!-- comun.ausentes.entrada -->
@@ -315,9 +320,9 @@ Venezuela, Cuba, and Nicaragua do not publish the records of their debates. Boli
 <!-- comun.fig.datos -->
 [Download the figure data]
 
-> [es] CSV y Excel, con su LÉAME. Sin formulario: son datos agregados.
+> [es] CSV y Excel, con su LÉAME. Son datos agregados.
 <!-- comun.fig.datos.nota -->
-CSV and Excel, with their README. No form: these are aggregate data.
+CSV and Excel, with their README. These are aggregate data.
 
 > [es] [Descargar la imagen]
 <!-- comun.fig.imagen -->
@@ -403,9 +408,9 @@ Instituto de Iberoamérica
 <!-- comun.privacidad.linea -->
 This website does not use cookies or analytics.
 
-> [es] El explorador tampoco recibe su archivo: no sale de su equipo. La descarga en Harvard Dataverse sí pide sus datos, y se lo avisamos antes del clic.
+> [es] El explorador tampoco recibe su archivo: no sale de su equipo.
 <!-- comun.privacidad.ampliada -->
-The explorer does not receive your file either: the file does not leave your computer. The download from Harvard Dataverse does ask for your details, and we tell you so before you click.
+The explorer does not receive your file either: the file does not leave your computer.
 
 > [es] Idioma
 <!-- comun.idioma.etiqueta -->
@@ -763,9 +768,9 @@ Three years of work. One download.
 <!-- inicio.empezar.entrada -->
 Here, the variables have to be built.
 
-> [es] **Sin programar.** [Los datos de cada figura], sin formulario. O [El Salvador] en [el explorador]: {{pais.sv.csv}}, de {{pais.sv.inicio}} a {{pais.sv.fin}}, con formulario.
+> [es] **Sin programar.** [Los datos de cada figura]. O [El Salvador] en [el explorador]: {{pais.sv.csv}}, de {{pais.sv.inicio}} a {{pais.sv.fin}}.
 <!-- inicio.empezar.salida1 -->
-**No coding.** [The data for each figure], no form. Or [El Salvador] in [the explorer]: {{pais.sv.csv}}, from {{pais.sv.inicio}} to {{pais.sv.fin}}, with a form.
+**No coding.** [The data for each figure]. Or [El Salvador] in [the explorer]: {{pais.sv.csv}}, from {{pais.sv.inicio}} to {{pais.sv.fin}}.
 
 > [es] **Con R o Python básico.** [Un país], de {{NUEVO:csv.min}} a {{NUEVO:csv.max}}: filtros, conteos, series.
 <!-- inicio.empezar.salida2 -->
@@ -1265,9 +1270,9 @@ The pattern is written first in the masculine. The feminine forms are more varie
 <!-- metodologia.5.p8 -->
 Not everything went in the same direction, and we say so: in Argentina, one correction moved rows from women to men. The claim that stands does not depend on direction: each correction brought the corpus closer to the Record.
 
-> [es] Pruébelo. Descargue los datos de la figura de apertura: palabras, turnos y oradoras, por cámara y década. Sin formulario. [Descargar los datos de la figura]
+> [es] Pruébelo. Descargue los datos de la figura de apertura: palabras, turnos y oradoras, por cámara y década. [Descargar los datos de la figura]
 <!-- metodologia.5.pruebelo -->
-Try it. Download the data for the opening figure: words, turns, and women speakers, by chamber and decade. No form. [Download the figure data]
+Try it. Download the data for the opening figure: words, turns, and women speakers, by chamber and decade. [Download the figure data]
 
 > [es] El reconocimiento óptico: lo que falló
 <!-- metodologia.6.titulo -->
@@ -1377,6 +1382,10 @@ Reproducibility has a boundary, and it is measured. From the tagged text onward�
 <!-- metodologia.9.p5 -->
 What comes before—OCR, extraction, cleaning, tagging—falls outside that guarantee. The recognized pages and the human linkage decisions are stored frozen, as input. Anyone who cites the reproducibility of this corpus must say from where.
 
+> [es] El método completo, con su código, está publicado para reproducirlo o ampliarlo. [Ver las herramientas]
+<!-- metodologia.9.codigo -->
+The full method, with its code, is published so that it can be reproduced or extended. [View the tools]
+
 > [es] Pruébelo. Elija su país y copie su cita, con su edición y su DOI. [Ver los países]
 <!-- metodologia.9.pruebelo -->
 Try it. Choose your country and copy its citation, with its edition and its DOI. [View the countries]
@@ -1432,9 +1441,9 @@ It is not a survey data matrix. Choose by what you already know how to do.
 <!-- usar.empezar.s1.titulo -->
 No coding
 
-> [es] Abra El Salvador en el explorador. Busque en el texto completo; filtre por fecha, partido, legislatura o diputado; exporte con su cita. Es el país de prueba: {{pais.sv.csv}}, y cubre solo de {{pais.sv.inicio}} a {{pais.sv.fin}}. O llévese los datos de una figura, en CSV y Excel, sin formulario. ⏎  ⏎ [Abrir el explorador] [Descargar los datos de la figura]
+> [es] Abra El Salvador en el explorador. Busque en el texto completo; filtre por fecha, partido, legislatura o diputado; exporte con su cita. Es el país de prueba: {{pais.sv.csv}}, y cubre solo de {{pais.sv.inicio}} a {{pais.sv.fin}}. O llévese los datos de una figura, en CSV y Excel. ⏎  ⏎ [Abrir el explorador] [Descargar los datos de la figura]
 <!-- usar.empezar.s1.texto -->
-Open El Salvador in the explorer. Search the full text; filter by date, party, legislature (the term each Record prints), or deputy; export with its citation. It is the test country: {{pais.sv.csv}}, and it covers only {{pais.sv.inicio}} to {{pais.sv.fin}}. Or take the data for a figure, in CSV and Excel, with no form.
+Open El Salvador in the explorer. Search the full text; filter by date, party, legislature (the term each Record prints), or deputy; export with its citation. It is the test country: {{pais.sv.csv}}, and it covers only {{pais.sv.inicio}} to {{pais.sv.fin}}. Or take the data for a figure, in CSV and Excel.
 
 [Open the explorer] [Download the figure data]
 
@@ -1458,6 +1467,16 @@ The full corpus: {{dois.n|letra}} downloads, one per country, {{NUEVO:csv.total}
 
 [View the {{dois.n|letra}} DOIs]
 
+> [es] Con un asistente de IA
+<!-- usar.empezar.s4.titulo -->
+With an AI assistant
+
+> [es] Pregunte con sus palabras: el asistente busca, cuenta y le devuelve cifras, pasajes y gráficos. Avisa de los límites de cada corpus.  [Ver las herramientas]
+<!-- usar.empezar.s4.texto -->
+Ask in your own words: the assistant searches, counts, and returns numbers, passages, and charts. It warns you about each corpus's limits.
+
+[View the tools]
+
 > [es] Dos grupos con la misma base pueden llegar a resultados distintos sin que ninguno se haya equivocado. No es un defecto: es lo que ocurre cuando las decisiones de análisis son suyas.
 <!-- usar.empezar.cierre -->
 Two groups with the same database can reach different results without either one having made a mistake. It is not a defect: it is what happens when the analysis decisions are yours.
@@ -1469,10 +1488,6 @@ The path, step by step
 > [es] **Elija un país.** Si duda, El Salvador: es el archivo más pequeño.
 <!-- usar.camino.p1 -->
 **Choose a country.** If in doubt, El Salvador: it is the smallest file.
-
-> [es] **Antes del clic.** Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto. Los datos de las figuras no lo piden.
-<!-- usar.camino.p2 -->
-**Before you click.** Before you download, Harvard Dataverse will ask for your name, email, institution, position, and intended use. The figure data do not require it.
 
 > [es] **Descargue un archivo, no los {{paquete.ficheros}}.** Para el explorador basta el que termina en `_interventions.csv`. No lo abra con doble clic ni en una hoja de cálculo: puede cortar filas y textos. ⏎  ⏎ [Descargar en Dataverse]
 <!-- usar.camino.p3 -->
@@ -1656,9 +1671,9 @@ If your Record is in one PDF per session, answering costs an afternoon. Here it 
 <!-- instituciones.parlamento.pasos.titulo -->
 Three steps, no coding
 
-> [es] Elija su cámara. Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto. De los {{paquete.ficheros}} archivos necesita uno: el que termina en `_interventions.csv`.
+> [es] Elija su cámara. De los {{paquete.ficheros}} archivos necesita uno: el que termina en `_interventions.csv`.
 <!-- instituciones.parlamento.paso1 -->
-Choose your chamber. Before you download, Harvard Dataverse will ask for your name, email, institution, position, and intended use. Of the {{paquete.ficheros}} files, you need one: the one that ends in `_interventions.csv`.
+Choose your chamber. Of the {{paquete.ficheros}} files, you need one: the one that ends in `_interventions.csv`.
 
 > [es] No lo abra con doble clic. Vaya al explorador, pulse «Elegir archivo…» y selecciónelo. Al elegirlo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, pruebe antes con El Salvador ({{pais.sv.csv}}). [Abrir el explorador]
 <!-- instituciones.parlamento.paso2 -->
@@ -1696,9 +1711,9 @@ The international organization
 <!-- instituciones.organismo.sellleva.titulo -->
 What you take, without downloading the corpus
 
-> [es] Una tabla de indicadores por cámara y década, en CSV y Excel, sin formulario. Cada valor trae su n y su denominador, en palabras. Cada década dice cuántas cámaras hay: de {{decada.n_corpus.1970s|letra}} en la primera a {{decada.n_corpus.2020s|letra}} en la última. El LÉAME dice qué mide cada columna. [Descargar la tabla] [Descargar la imagen]
+> [es] Una tabla de indicadores por cámara y década, en CSV y Excel. Cada valor trae su n y su denominador, en palabras. Cada década dice cuántas cámaras hay: de {{decada.n_corpus.1970s|letra}} en la primera a {{decada.n_corpus.2020s|letra}} en la última. El LÉAME dice qué mide cada columna. [Descargar la tabla] [Descargar la imagen]
 <!-- instituciones.organismo.sellleva -->
-A table of indicators by chamber and decade, in CSV and Excel, no form. Each value carries its n and its denominator, in words. Each decade states how many chambers there are: from {{decada.n_corpus.1970s|letra}} in the first to {{decada.n_corpus.2020s|letra}} in the last. The README says what each column measures. [Download the table] [Download the image]
+A table of indicators by chamber and decade, in CSV and Excel. Each value carries its n and its denominator, in words. Each decade states how many chambers there are: from {{decada.n_corpus.1970s|letra}} in the first to {{decada.n_corpus.2020s|letra}} in the last. The README says what each column measures. [Download the table] [Download the image]
 
 > [es] Cómo leerla
 <!-- instituciones.organismo.leer.titulo -->
@@ -1735,6 +1750,10 @@ CC BY 4.0 license: reuse data, tables, and figures, citing the source.
 > [es] Cada país tiene su DOI en Harvard Dataverse. Una edición publicada no cambia: lo nuevo sale con otro número. Los identificadores son estables dentro de una edición, no entre ediciones.
 <!-- instituciones.cierre.estabilidad -->
 Each country has its DOI in Harvard Dataverse. A published edition does not change: anything new is published under another number. Identifiers are stable within an edition, not across editions.
+
+> [es] ¿Quiere el mismo formato para sus comisiones o para otra cámara? El método está publicado y es abierto. [Ver las herramientas]
+<!-- instituciones.cierre.construir -->
+Want the same format for your committees or for another chamber? The method is published and open. [View the tools]
 
 > [es] ¿No sabe por dónde empezar? [Escribirnos]
 <!-- instituciones.cierre.contacto -->
@@ -2150,4 +2169,495 @@ Anyone who builds on someone else's data needs to know what moves and what does 
 > [es] Una infraestructura de datos para las ciencias sociales y humanas: las mismas {{columnas.n}} columnas en las {{corpus.n|letra}} cámaras, un DOI por país y ediciones que no cambian.
 <!-- instituciones.cierre.que -->
 A data infrastructure for the social sciences and humanities: the same {{columnas.n}} columns in all {{corpus.n|letra}} chambers, one DOI per country, and editions that do not change.
+
+---
+
+## 9. Herramientas · Tools (`/[lang]/herramientas/`)
+
+> [es] [Herramientas]
+<!-- comun.nav.herramientas -->
+[Tools]
+
+> [es] Herramientas · ParlaIbero
+<!-- herramientas.meta.titulo -->
+Tools · ParlaIbero
+
+> [es] Preguntar a los {{corpus.n}} corpus desde un asistente de IA, y el método con el que se construyeron, abierto para reproducirlo o ampliarlo.
+<!-- herramientas.meta.descripcion -->
+Ask the {{corpus.n}} corpora questions from an AI assistant, and the method used to build them, open to be reproduced or extended.
+
+> [es] Herramientas
+<!-- herramientas.titulo -->
+Tools
+
+> [es] Dos herramientas abiertas. Una sirve para preguntar a los datos sin programar. La otra, para construir un corpus como este.
+<!-- herramientas.entradilla -->
+Two open tools. One lets you ask the data questions without coding. The other lets you build a corpus like this one.
+
+> [es] Preguntar a los datos desde un asistente de IA
+<!-- herramientas.mcp.titulo -->
+Ask the data from an AI assistant
+
+> [es] Un asistente de IA, como Claude, puede consultar los {{corpus.n}} corpus por usted. Escriba la pregunta con sus palabras. El asistente busca, cuenta y le devuelve cifras, pasajes y gráficos.
+<!-- herramientas.mcp.que -->
+An AI assistant, such as Claude, can query the {{corpus.n}} corpora for you. Write the question in your own words. The assistant searches, counts, and returns numbers, passages, and charts.
+
+> [es] Lo hace con un conector abierto, `parlaibero-mcp`. MCP es el estándar con el que los asistentes usan herramientas externas. Funciona con Claude, ChatGPT en su aplicación de escritorio, Antigravity, OpenCode, Cursor y otros.
+<!-- herramientas.mcp.como -->
+It does so through an open connector, `parlaibero-mcp`. MCP is the standard that assistants use to work with external tools. It works with Claude, ChatGPT in its desktop app, Antigravity, OpenCode, Cursor, and others.
+
+> [es] Instalarlo
+<!-- herramientas.mcp.instalar.titulo -->
+Install it
+
+> [es] Necesita `uv`, un instalador gratuito de Python. Después, en Claude Code, una línea:  ```bash claude mcp add parlaibero -s user -- uvx parlaibero-mcp ```
+<!-- herramientas.mcp.instalar -->
+You need `uv`, a free Python installer. Then, in Claude Code, one line:
+
+```bash
+claude mcp add parlaibero -s user -- uvx parlaibero-mcp
+```
+
+> [es] Para otros programas, el LÉAME (`README.md`) del repositorio trae la configuración. [Ver el repositorio]
+<!-- herramientas.mcp.instalar.otros -->
+For other programs, the repository's README (`README.md`) has the configuration. [View the repository]
+
+> [es] Los datos se descargan de Harvard Dataverse a su equipo y se consultan allí. Sus preguntas no salen de su equipo hacia nosotros. Los {{corpus.n}} países ocupan unos {{NUEVO:mcp.disco}}; El Salvador, {{pais.sv.csv}}.
+<!-- herramientas.mcp.local -->
+The data are downloaded from Harvard Dataverse to your computer and queried there. Your questions do not travel from your computer to us. The {{corpus.n}} countries take up about {{NUEVO:mcp.disco}}; El Salvador, {{pais.sv.csv}}.
+
+> [es] Lo que puede pedirle
+<!-- herramientas.mcp.hace.titulo -->
+What you can ask it
+
+> [es] - Cuántas veces se dice una palabra o una frase, año a año, en una cámara o en varias. - Cuándo aparece un término por primera vez en cada cámara, y quién lo dijo. - Qué palabras distinguen a dos grupos: diputadas y diputados, dos partidos, dos periodos. - Cuánto habla cada grupo frente a su peso en la cámara. - Los pasajes en su contexto, para leerlos. - La serie lista para R o Python, su gráfico y la cita de cada conjunto.
+<!-- herramientas.mcp.hace -->
+- How often a word or a phrase is said, year by year, in one chamber or in several.
+- When a term first appears in each chamber, and who said it.
+- Which words set two groups apart: women and men deputies, two parties, two periods.
+- How much each group speaks compared with its weight in the chamber.
+- Passages in their context, to read them.
+- The series ready for R or Python, its chart, and the citation of each dataset.
+
+> [es] Lo que le avisa
+<!-- herramientas.mcp.avisa.titulo -->
+What it warns you about
+
+> [es] El conector conoce los límites medidos de cada corpus y los dice. Avisa cuando un año tiene poca base, cuando quien preside domina una comparación y cuando documentos leídos en el pleno inflan un recuento.
+<!-- herramientas.mcp.avisa -->
+The connector knows the measured limits of each corpus and states them. It warns you when a year rests on little data, when the chair dominates a comparison, and when documents read aloud in the plenary inflate a count.
+
+> [es] Cuenta y busca; no interpreta. La lectura, y citar cada conjunto con su DOI y su edición, son de quien pregunta.
+<!-- herramientas.mcp.noes -->
+It counts and searches; it does not interpret. The reading, and citing each dataset with its DOI and its edition, are up to whoever asks.
+
+> [es] Ejemplos
+<!-- herramientas.ejemplos.titulo -->
+Examples
+
+> [es] Preguntas reales, escritas como las escribiría usted. Debajo, lo que hace el asistente y lo que devuelve.
+<!-- herramientas.ejemplos.entrada -->
+Real questions, written the way you would write them. Below each one, what the assistant does and what it returns.
+
+> [es] Una cámara
+<!-- herramientas.ejemplos.uno.rotulo -->
+One chamber
+
+> [es] «¿Cuándo se habla de vacancia presidencial en el Congreso de Perú?»
+<!-- herramientas.ej1.pregunta -->
+“When does the plenary in Peru talk about presidential vacancy?”
+
+> [es] Cuenta la palabra año a año, por millón de palabras dichas.
+<!-- herramientas.ej1.hace -->
+It counts the word year by year, per million words spoken.
+
+> [es] Una serie con picos en {{NUEVO:ej1.picos}}: los años de las mociones de vacancia. Con su gráfico, listo para un artículo.
+<!-- herramientas.ej1.obtiene -->
+A series with peaks in {{NUEVO:ej1.picos}}: the years of the vacancy motions. With its chart, ready for an article.
+
+> [es] `ngram_viewer`
+<!-- herramientas.ej1.herramienta -->
+`ngram_viewer`
+
+> [es] «En la Cámara de Diputados de México, ¿quién habla de paridad?»
+<!-- herramientas.ej2.pregunta -->
+“In Mexico's Cámara de Diputados, who talks about parity (‘paridad’)?”
+
+> [es] Cuenta la palabra por sexo desde {{NUEVO:ej2.desde}} y la divide por todo lo que dice cada grupo.
+<!-- herramientas.ej2.hace -->
+It counts the word by sex since {{NUEVO:ej2.desde}} and divides it by everything each group says.
+
+> [es] Las diputadas la dicen {{NUEVO:ej2.f}} veces por millón de palabras; los diputados, {{NUEVO:ej2.m}}.
+<!-- herramientas.ej2.obtiene -->
+Women deputies say it {{NUEVO:ej2.f}} times per million words; men deputies, {{NUEVO:ej2.m}}.
+
+> [es] `term_frequency`
+<!-- herramientas.ej2.herramienta -->
+`term_frequency`
+
+> [es] «¿Qué palabras distinguen a diputadas y diputados en el Congreso de los Diputados entre {{NUEVO:ej3.desde}} y {{NUEVO:ej3.hasta}}?»
+<!-- herramientas.ej3.pregunta -->
+“Which words set women and men deputies apart in Spain's Congreso de los Diputados between {{NUEVO:ej3.desde}} and {{NUEVO:ej3.hasta}}?”
+
+> [es] Compara el vocabulario de los dos grupos. Avisa de que quien preside domina la comparación, y la repite sin la presidencia.
+<!-- herramientas.ej3.hace -->
+It compares the vocabulary of the two groups. It warns that the chair dominates the comparison, and repeats it without the chair.
+
+> [es] Con la presidencia, gana el vocabulario de las votaciones: {{NUEVO:ej3.con}}. Sin ella, entre las primeras: {{NUEVO:ej3.sin}}.
+<!-- herramientas.ej3.obtiene -->
+With the chair included, the vocabulary of voting comes first: {{NUEVO:ej3.con}}. Without it, among the top words: {{NUEVO:ej3.sin}}.
+
+> [es] `distinctive_words`
+<!-- herramientas.ej3.herramienta -->
+`distinctive_words`
+
+> [es] Varias cámaras
+<!-- herramientas.ejemplos.varios.rotulo -->
+Several chambers
+
+> [es] «¿Cuándo llega la palabra feminicidio, o femicidio, a cada parlamento?»
+<!-- herramientas.ej4.pregunta -->
+“When does the word ‘feminicidio’, or ‘femicidio’, reach each chamber?”
+
+> [es] Busca las dos formas a la vez y fecha su primera aparición en cada cámara, con el turno que la contiene.
+<!-- herramientas.ej4.hace -->
+It searches both forms at once and dates their first appearance in each chamber, with the speaking turn that contains it.
+
+> [es] Llega a {{NUEVO:ej4.n|letra}} cámaras entre {{NUEVO:ej4.primera}} y {{NUEVO:ej4.ultima}}. Si se busca solo «feminicidio», Guatemala casi desaparece después de {{NUEVO:ej4.gt_corte}}: su ley dice «femicidio».
+<!-- herramientas.ej4.obtiene -->
+It reaches {{NUEVO:ej4.n|letra}} chambers between {{NUEVO:ej4.primera}} and {{NUEVO:ej4.ultima}}. If you search only for ‘feminicidio’, Guatemala almost disappears after {{NUEVO:ej4.gt_corte}}: its law says ‘femicidio’.
+
+> [es] `term_counter` · `ngram_viewer`
+<!-- herramientas.ej4.herramienta -->
+`term_counter` · `ngram_viewer`
+
+> [es] Primera aparición de «feminicidio» o «femicidio» en el pleno de cada cámara
+<!-- herramientas.ej4.fig.titulo -->
+First appearance of ‘feminicidio’ or ‘femicidio’ in each chamber's plenary
+
+> [es] Año del primer turno de palabra que contiene cualquiera de las dos formas, en la edición publicada de cada conjunto. Lo mide el conector.
+<!-- herramientas.ej4.fig.nota -->
+Year of the first speaking turn that contains either form, in the published edition of each dataset. Measured by the connector.
+
+> [es] Cámara
+<!-- herramientas.ej4.fig.col.camara -->
+Chamber
+
+> [es] Primera aparición
+<!-- herramientas.ej4.fig.col.anio -->
+First appearance
+
+> [es] «Compara cuánto se habla de cambio climático en los parlamentos de España, Portugal y América Latina.»
+<!-- herramientas.ej5.pregunta -->
+“Compare how much climate change is discussed in the chambers of Spain, Portugal, and Latin America.”
+
+> [es] Suma las formas en español y en portugués, y dibuja una línea por cámara.
+<!-- herramientas.ej5.hace -->
+It adds up the Spanish and Portuguese forms and draws one line per chamber.
+
+> [es] {{NUEVO:ej5.n_pico|letra}} cámaras tienen su máximo en {{NUEVO:ej5.anio}}, el año de la cumbre del clima de Madrid.
+<!-- herramientas.ej5.obtiene -->
+{{NUEVO:ej5.n_pico|letra}} chambers peak in {{NUEVO:ej5.anio}}, the year of the Madrid climate summit.
+
+> [es] `ngram_viewer`
+<!-- herramientas.ej5.herramienta -->
+`ngram_viewer`
+
+> [es] «¿Se habla más de corrupción en Argentina o en España?»
+<!-- herramientas.ej6.pregunta -->
+“Is corruption discussed more in Argentina or in Spain?”
+
+> [es] Antes de comparar, revisa la base. Avisa de que en Argentina el {{NUEVO:ej6.pct_largos}} de las palabras está en turnos de más de diez mil, casi siempre documentos leídos.
+<!-- herramientas.ej6.hace -->
+Before comparing, it checks what the count rests on. It warns that in Argentina {{NUEVO:ej6.pct_largos}} of the words are in turns of more than ten thousand, almost always documents read aloud.
+
+> [es] Sin esos turnos, la tasa de Argentina en {{NUEVO:ej6.anio}} pasa de {{NUEVO:ej6.antes}} a {{NUEVO:ej6.despues}} por millón; la de España no cambia. La comparación honesta es la segunda.
+<!-- herramientas.ej6.obtiene -->
+Without those turns, Argentina's rate in {{NUEVO:ej6.anio}} goes from {{NUEVO:ej6.antes}} to {{NUEVO:ej6.despues}} per million; Spain's does not change. The honest comparison is the second one.
+
+> [es] `coverage` · `ngram_viewer`
+<!-- herramientas.ej6.herramienta -->
+`coverage` · `ngram_viewer`
+
+> [es] Cada respuesta lleva la edición de los datos que usó. El asistente le puede escribir también una nota de métodos con todo lo que ha ejecutado.
+<!-- herramientas.ejemplos.cierre -->
+Each answer carries the edition of the data it used. The assistant can also write you a methods note with everything it has run.
+
+> [es] Construir o reproducir un corpus
+<!-- herramientas.skills.titulo -->
+Build or reproduce a corpus
+
+> [es] El método con el que se construyeron los {{corpus.n}} corpus está publicado. Son {{NUEVO:skills.n|letra}} skills —archivos de instrucciones que Claude Code sigue paso a paso— y el código que ejecutan.
+<!-- herramientas.skills.que -->
+The method used to build the {{corpus.n}} corpora is published. It consists of {{NUEVO:skills.n|letra}} skills—instruction files that Claude Code follows step by step—and the code they run.
+
+> [es] Llevan un Diario de sesiones desde el PDF escaneado o el HTML hasta las {{columnas.n}} columnas de ParlaIbero. Reconocimiento de texto, limpieza, oradores, vinculación con el padrón y documentación, con un registro de cada decisión.
+<!-- herramientas.skills.recorrido -->
+They take a chamber's Record from the scanned PDF or the HTML to ParlaIbero's {{columnas.n}} columns. Text recognition, cleaning, speakers, linkage with the roster, and documentation, with a log of every decision.
+
+> [es] Para quién
+<!-- herramientas.skills.quien.titulo -->
+Who it is for
+
+> [es] **Para investigar.** Reproduzca el proceso de un país, revise una decisión de método o añada años, comisiones u otra cámara con el mismo formato.
+<!-- herramientas.skills.quien.investigacion -->
+**For research.** Reproduce the process for a country, review a methodological decision, or add years, committees, or another chamber in the same format.
+
+> [es] **Para un parlamento o un organismo.** Convierta los Diarios de su cámara en una tabla consultable, turno por turno, sin depender de nosotros.
+<!-- herramientas.skills.quien.parlamento -->
+**For a parliament or an organization.** Turn your chamber's Records into a searchable table, one speaking turn per row, without depending on us.
+
+> [es] [Ver el método, paso a paso]
+<!-- herramientas.skills.ver -->
+[View the method, step by step]
+
+> [es] Pide Claude Code, Python y, para los PDF escaneados, Ollama, que reconoce el texto en su equipo. Las skills están escritas en español.  ```bash git clone https://github.com/rodrodr/parlaibero-tools.git cd parlaibero-tools bash install_skills.sh ```
+<!-- herramientas.skills.pide -->
+It requires Claude Code, Python and, for scanned PDFs, Ollama, which recognizes the text on your computer. The skills are written in Spanish.
+
+```bash
+git clone https://github.com/rodrodr/parlaibero-tools.git
+cd parlaibero-tools
+bash install_skills.sh
+```
+
+> [es] Es el método tal como se aplicó, en su versión actual; no es una aplicación cerrada. La copia exacta del código que produjo cada edición publicada se conserva aparte.  [Ver el repositorio]
+<!-- herramientas.skills.noes -->
+It is the method as it was applied, in its current version; it is not a finished application. The exact copy of the code that produced each published edition is kept separately.
+
+[View the repository]
+
+> [es] El código es abierto, con licencia MIT. Si lo usa en un trabajo, cite el software como indica su archivo `CITATION.cff` y cite además el conjunto de cada país con su DOI.
+<!-- herramientas.licencia -->
+The code is open, under the MIT license. If you use it in your work, cite the software as its `CITATION.cff` file indicates, and also cite each country's dataset with its DOI.
+
+---
+
+## 10. El método, paso a paso (`/[lang]/herramientas/skills/`)
+
+> [es] El método, paso a paso · ParlaIbero
+<!-- skills.meta.titulo -->
+The method, step by step · ParlaIbero
+
+> [es] Cómo se convierte un Diario de sesiones en una tabla de turnos de palabra: los pasos, quién decide en cada uno y cómo se registra cada decisión.
+<!-- skills.meta.descripcion -->
+How a chamber's Record becomes a table of speaking turns: the steps, who decides at each one, and how every decision is logged.
+
+> [es] El método, paso a paso
+<!-- skills.titulo -->
+The method, step by step
+
+> [es] Cómo se convierte un Diario de sesiones en una tabla, un turno de palabra por fila. Es el mismo método con el que se hicieron los {{corpus.n}} corpus, y cualquiera puede aplicarlo.
+<!-- skills.entradilla -->
+How a chamber's Record becomes a table, one speaking turn per row. It is the same method used to build the {{corpus.n}} corpora, and anyone can apply it.
+
+> [es] Skills y código
+<!-- skills.que.titulo -->
+Skills and code
+
+> [es] Una skill es un archivo de instrucciones que un asistente de IA sigue cuando la tarea lo pide: qué hacer, en qué orden, con qué herramientas y cuándo parar. Es la palabra con que Claude Code y otros asistentes llaman a estos archivos; por eso aquí no se traduce.
+<!-- skills.que.definicion -->
+A skill is a file of instructions that an AI assistant follows when a task calls for it: what to do, in what order, with which tools, and when to stop. It is the name Claude Code and other assistants give these files.
+
+> [es] Son {{NUEVO:skills.n|letra}} skills de Claude Code. Cada una describe un paso: qué lee, qué hace, qué escribe y cuándo debe detenerse.
+<!-- skills.que.texto -->
+There are {{NUEVO:skills.n|letra}} Claude Code skills. Each one describes a step: what it reads, what it does, what it writes, and when it must stop.
+
+> [es] El trabajo repetible lo hace código determinista: el mismo archivo da siempre el mismo resultado. El asistente solo interviene donde hace falta juicio, como un orador mal reconocido o un nombre que admite dos lecturas.
+<!-- skills.que.reparto -->
+The repeatable work is done by deterministic code: the same file always gives the same result. The assistant only steps in where judgment is needed, such as a misrecognized speaker or a name that can be read two ways.
+
+> [es] Y ninguna de esas decisiones es definitiva sin una persona. El método está hecho para que quien investiga vea lo que la máquina no ve.
+<!-- skills.que.persona -->
+And none of those decisions is final without a person. The method is built so that whoever does the research sees what the machine does not.
+
+> [es] De la fuente a la tabla
+<!-- skills.recorrido.titulo -->
+From the source to the table
+
+> [es] {{NUEVO:skills.pipeline_n|letra}} pasos, en este orden. Cada uno deja su resultado en una carpeta propia, de modo que se puede volver a cualquier punto sin rehacer lo anterior.
+<!-- skills.recorrido.entrada -->
+{{NUEVO:skills.pipeline_n|letra}} steps, in this order. Each one leaves its result in a folder of its own, so you can go back to any point without redoing what came before.
+
+> [es] Preparar
+<!-- skills.fase.preparar -->
+Prepare
+
+> [es] **Configurar el país.** Lee unos pocos Diarios, deduce su formato —cómo se escriben las fechas, cómo se anuncia a un orador— y pregunta lo que no puede deducir.
+<!-- skills.paso.bootstrap -->
+**Set up the country.** It reads a few Records, works out their format—how dates are written, how a speaker is announced—and asks about what it cannot work out.
+
+> [es] Del documento al texto
+<!-- skills.fase.texto -->
+From document to text
+
+> [es] **Reconocer el texto.** Solo para los PDF escaneados. Un modelo que funciona en su equipo lee cada página; nada se envía fuera.
+<!-- skills.paso.ocr -->
+**Recognize the text.** Only for scanned PDFs. A model that runs on your computer reads each page; nothing is sent anywhere.
+
+> [es] **Extraer.** Reúne cada sesión en un texto fiel, con sus saltos de página. No corrige nada: es el punto al que siempre se puede volver.
+<!-- skills.paso.extract -->
+**Extract.** It gathers each session into a faithful text, with its page breaks. It corrects nothing: it is the point you can always go back to.
+
+> [es] **Limpiar.** Quita cabeceras, pies y números de página, une las palabras partidas al final de línea y deja cada intervención en su párrafo.
+<!-- skills.paso.correct -->
+**Clean.** It removes headers, footers, and page numbers, rejoins words split at the end of a line, and puts each intervention in its own paragraph.
+
+> [es] De la sesión a los turnos
+<!-- skills.fase.sesion -->
+From session to turns
+
+> [es] **Fechar y describir la sesión.** Fecha, número, tipo, legislatura y quién preside, tramo a tramo, con los relevos.
+<!-- skills.paso.meta -->
+**Date and describe the session.** Date, number, type, legislature, and who chairs, segment by segment, including each handover.
+
+> [es] **Apartar duplicados.** Una misma sesión publicada dos veces se aparta, sin borrarla, antes de seguir.
+<!-- skills.paso.dedupe -->
+**Set duplicates aside.** A session published twice is set aside, without deleting it, before going on.
+
+> [es] **Marcar los turnos.** Señala dónde empieza cada turno de palabra y quién lo toma. Es el paso más delicado, y el que tiene el umbral más exigente.
+<!-- skills.paso.tag -->
+**Mark the turns.** It marks where each speaking turn begins and who takes it. It is the most delicate step, and the one with the strictest threshold.
+
+> [es] **Pasar a tabla.** Convierte el texto marcado en filas, un turno de palabra por fila, con su orden en la sesión.
+<!-- skills.paso.matrix -->
+**Turn it into a table.** It converts the marked text into rows, one speaking turn per row, with its order in the session.
+
+> [es] De los turnos a las personas
+<!-- skills.fase.personas -->
+From turns to people
+
+> [es] **Reunir el padrón.** La lista de quien tuvo escaño en cada legislatura, de la fuente oficial o del pase de lista.
+<!-- skills.paso.deputies -->
+**Build the roster.** The list of who held a seat in each legislature, from the official source or from the roll call.
+
+> [es] **Vincular.** Une cada orador con su diputado o diputada. Lo dudoso pasa por revisión humana, y lo revisado se conserva.
+<!-- skills.paso.match -->
+**Link.** It links each speaker to their deputy. Doubtful cases go through human review, and what is reviewed is kept.
+
+> [es] **Completar.** Añade a cada turno el partido, el distrito y el sexo de quien habla, según el mandato vigente aquel día.
+<!-- skills.paso.merge -->
+**Complete.** It adds to each turn the party, district, and sex of the speaker, according to the term in force that day.
+
+> [es] Publicar
+<!-- skills.fase.publicar -->
+Publish
+
+> [es] **Igualar.** Lleva la tabla de cada país a las mismas {{columnas.n}} columnas, con identificadores estables dentro de una edición.
+<!-- skills.paso.standardize -->
+**Align.** It brings each country's table to the same {{columnas.n}} columns, with identifiers that are stable within an edition.
+
+> [es] **Documentar.** Escribe el LÉAME, el diccionario de datos, las limitaciones conocidas y los metadatos de cada país.
+<!-- skills.paso.document -->
+**Document.** It writes each country's README, data dictionary, known limitations, and metadata.
+
+> [es] El orden importa. Los duplicados se apartan antes de marcar los turnos: si no, la misma sesión contaría dos veces al aprender cómo anuncia cada cámara a sus oradores.
+<!-- skills.recorrido.orden -->
+Order matters. Duplicates are set aside before the turns are marked: otherwise the same session would count twice when learning how each chamber announces its speakers.
+
+> [es] Quién decide en cada paso
+<!-- skills.confianza.titulo -->
+Who decides at each step
+
+> [es] Cada paso puntúa la confianza en su propio resultado, y la puntuación decide qué pasa después.
+<!-- skills.confianza.texto -->
+Each step scores its confidence in its own result, and the score decides what happens next.
+
+> [es] **Sigue (AUTO).** La confianza es alta: el resultado se guarda y el proceso continúa.
+<!-- skills.confianza.auto -->
+**It continues (AUTO).** Confidence is high: the result is saved and the process goes on.
+
+> [es] **Se marca (FLAG).** El resultado vale, pero tiene dudas. El proceso continúa y el caso queda en una lista para revisarlo a mano.
+<!-- skills.confianza.flag -->
+**It is flagged (FLAG).** The result is valid but uncertain. The process goes on, and the case is listed for review by hand.
+
+> [es] **Se detiene (HALT).** La confianza no basta. Nada avanza hasta que una persona interviene.
+<!-- skills.confianza.halt -->
+**It stops (HALT).** Confidence is not enough. Nothing moves until a person steps in.
+
+> [es] Marcar los turnos y vincular a los oradores tienen umbrales más exigentes que el resto: un error ahí atribuye palabras a quien no las dijo.
+<!-- skills.confianza.umbrales -->
+Marking the turns and linking the speakers have stricter thresholds than the rest: a mistake there attributes words to someone who did not say them.
+
+> [es] Para controlar el proceso
+<!-- skills.control.titulo -->
+To control the process
+
+> [es] Además de los pasos, {{NUEVO:skills.control_n|letra}} skills sirven en cualquier momento.
+<!-- skills.control.entrada -->
+Besides the steps, {{NUEVO:skills.control_n|letra}} skills can be used at any time.
+
+> [es] **Estado.** Qué está hecho, qué espera revisión y qué se ha detenido, por país y por sesión.
+<!-- skills.control.status -->
+**Status.** What is done, what awaits review, and what has stopped, by country and by session.
+
+> [es] **Revisión.** Recorre uno a uno los casos marcados: aceptar, corregir, saltar.
+<!-- skills.control.review -->
+**Review.** It goes through the flagged cases one by one: accept, correct, skip.
+
+> [es] **Corrección.** Aplica un arreglo a una sesión, a un tramo de sesiones o a todo un paso, y marca lo que hay que rehacer.
+<!-- skills.control.feedback -->
+**Correction.** It applies a fix to one session, to a range of sessions, or to a whole step, and marks what must be redone.
+
+> [es] **Decisión.** Registra una decisión de método con su evidencia medida. Sin evidencia no se guarda.
+<!-- skills.control.decide -->
+**Decision.** It logs a methodological decision with its measured evidence. Without evidence, nothing is saved.
+
+> [es] **Validación.** Toma una muestra al azar y la revisa, para medir los errores que el proceso no ve.
+<!-- skills.control.validate -->
+**Validation.** It draws a random sample and reviews it, to measure the errors the process does not see.
+
+> [es] **Informe.** Reúne en un documento lo hecho en un país, con sus decisiones y sus cifras.
+<!-- skills.control.report -->
+**Report.** It gathers into one document what was done for a country, with its decisions and its figures.
+
+> [es] **Guía.** Explica el método a quien empieza y le propone por dónde seguir.
+<!-- skills.control.teach -->
+**Guide.** It explains the method to newcomers and suggests where to go next.
+
+> [es] **Mejora.** Corrige una skill a partir de lo que se observó al usarla, y deja escrito el cambio.
+<!-- skills.control.refine -->
+**Improvement.** It corrects a skill based on what was observed when using it, and records the change.
+
+> [es] Cada decisión, con su prueba
+<!-- skills.decisiones.titulo -->
+Every decision, with its evidence
+
+> [es] Toda decisión que alguien podría discutir después se escribe en el momento: qué se decidió, qué alternativas había y qué medida lo justifica.
+<!-- skills.decisiones.texto -->
+Any decision someone might question later is written down at the time: what was decided, what the alternatives were, and what measurement justifies it.
+
+> [es] Las decisiones superadas no se borran: se marcan y se enlazan desde la que las sustituye. De ese registro sale, generado, el documento de metodología del proyecto.
+<!-- skills.decisiones.superadas -->
+Superseded decisions are not deleted: they are marked and linked from the one that replaces them. The project's methodology document is generated from that log.
+
+> [es] Para empezar
+<!-- skills.empezar.titulo -->
+Getting started
+
+> [es] Instale las skills, abra Claude Code en la carpeta de su proyecto y pida la guía. Le preguntará qué tiene y le dirá por dónde seguir.  ```bash git clone https://github.com/rodrodr/parlaibero-tools.git cd parlaibero-tools bash install_skills.sh ```
+<!-- skills.empezar.texto -->
+Install the skills, open Claude Code in your project folder, and ask for the guide. It will ask what you have and tell you where to go next.
+
+```bash
+git clone https://github.com/rodrodr/parlaibero-tools.git
+cd parlaibero-tools
+bash install_skills.sh
+```
+
+> [es] Después, dentro de Claude Code: `/diaries-teach` para la guía, o `/diaries-bootstrap` para configurar un país.
+<!-- skills.empezar.guia -->
+Then, inside Claude Code: `/diaries-teach` for the guide, or `/diaries-bootstrap` to set up a country.
+
+> [es] Pide Claude Code, Python y, solo para los PDF escaneados, Ollama, que reconoce el texto en su equipo. Las skills están escritas en español.
+<!-- skills.empezar.pide -->
+It requires Claude Code, Python and, only for scanned PDFs, Ollama, which recognizes the text on your computer. The skills are written in Spanish.
+
+> [es] La documentación técnica, con las fórmulas de confianza y las opciones de cada paso, está en el repositorio. [Ver el repositorio]
+<!-- skills.empezar.doc -->
+The technical documentation, with the confidence formulas and the options of each step, is in the repository (in Spanish). [View the repository]
+
+> [es] Es el método tal como se aplicó, en su versión actual. La copia exacta del código que produjo cada edición publicada se conserva aparte.
+<!-- skills.empezar.noes -->
+It is the method as it was applied, in its current version. The exact copy of the code that produced each published edition is kept separately.
 

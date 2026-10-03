@@ -1,0 +1,146 @@
+---
+/**
+ * HERRAMIENTAS (copy §9, aprobado el 2026-10-03). El conector MCP para preguntar a los datos desde un asistente de IA
+ * y los skills del método para construir o reproducir un corpus.
+ *  · Anclas estables: #mcp · #ejemplos · #skills · #licencia.
+ *  · Las cifras de los ejemplos las mide el PROPIO MCP sobre la edición publicada (diaries/scripts/scrollytelling/
+ *    medir_ejemplos_mcp.py → bloques/ejemplos_mcp.json → exportar_sitio.py, puerta 9). Aquí no se mide nada.
+ *  · Los dos bloques de código se desplazan en horizontal: reciben el foco del teclado y llevan rol y nombre, como los
+ *    fragmentos de «Usar los datos».
+ *  · Ningún nombre de parlamentario: los ejemplos se cuentan por cámara, país y año.
+ */
+import Base from '../../layouts/Base.astro';
+import FigLlegada from '../../components/FigLlegada.astro';
+import { t, plano, rotulo, tBloques } from '../../lib/i18n';
+import { conCodigo as bloqueConCodigo, conBotones as bloqueConBotones } from '../../lib/bloques';
+import { url, PAGINAS } from '../../lib/rutas';
+import { rutasPorIdioma, type Lang } from '../../lib/idiomas';
+import { ENLACES } from '../../config/enlaces';
+
+export const getStaticPaths = rutasPorIdioma;
+const lang = Astro.params.lang as Lang;
+
+const conCodigo = (clave: string) => bloqueConCodigo(lang, clave);
+const conBotones = (clave: string, destinos: string[]) => bloqueConBotones(lang, clave, destinos);
+const otros = conBotones('herramientas.mcp.instalar.otros', [ENLACES.herramientas]);
+const noes = conBotones('herramientas.skills.noes', [ENLACES.herramientas]);
+const rotuloVer = rotulo(lang, 'herramientas.skills.ver');
+const EJEMPLOS = { uno: [1, 2, 3], varios: [4, 5, 6] } as const;
+---
+<Base lang={lang} ruta={PAGINAS.herramientas} titulo={plano(lang, 'herramientas.meta.titulo')} descripcion={plano(lang, 'herramientas.meta.descripcion')}>
+  <header class="contenedor portada">
+    <h1 set:html={t(lang, 'herramientas.titulo')} />
+    <p class="lede" set:html={t(lang, 'herramientas.entradilla')} />
+  </header>
+
+  {/* 9.1 · Preguntar a los datos desde un asistente de IA */}
+  <section class="seccion primera" id="mcp" aria-labelledby="mcp-t">
+    <div class="contenedor columnas">
+      <div class="principal">
+        <h2 id="mcp-t" set:html={t(lang, 'herramientas.mcp.titulo')} />
+        <p class="lede" set:html={t(lang, 'herramientas.mcp.que')} />
+        <p set:html={t(lang, 'herramientas.mcp.como')} />
+
+        <h3 set:html={t(lang, 'herramientas.mcp.instalar.titulo')} />
+        <div class="con-codigo"><Fragment set:html={conCodigo('herramientas.mcp.instalar')} /></div>
+        <p set:html={otros.texto} />
+        {otros.botones && <p class="botones" set:html={otros.botones} />}
+        <p class="nota" set:html={t(lang, 'herramientas.mcp.local')} />
+      </div>
+      <div class="lateral">
+        <h3 set:html={t(lang, 'herramientas.mcp.hace.titulo')} />
+        <div class="lista"><Fragment set:html={tBloques(lang, 'herramientas.mcp.hace')} /></div>
+        <h3 set:html={t(lang, 'herramientas.mcp.avisa.titulo')} />
+        <p set:html={t(lang, 'herramientas.mcp.avisa')} />
+        <p class="noes" set:html={t(lang, 'herramientas.mcp.noes')} />
+      </div>
+    </div>
+  </section>
+
+  {/* 9.2 · Ejemplos: una cámara y varias cámaras */}
+  <section class="seccion" id="ejemplos" aria-labelledby="ejemplos-t">
+    <div class="contenedor">
+      <h2 id="ejemplos-t" set:html={t(lang, 'herramientas.ejemplos.titulo')} />
+      <p class="lede" set:html={t(lang, 'herramientas.ejemplos.entrada')} />
+      {(['uno', 'varios'] as const).map((grupo) => (
+        <div class="grupo">
+          <h3 class="kicker" id={`ejemplos-${grupo}`} set:html={t(lang, `herramientas.ejemplos.${grupo}.rotulo`)} />
+          <ol class="ejemplos" role="list" aria-labelledby={`ejemplos-${grupo}`}>
+            {EJEMPLOS[grupo].map((n) => (
+              <li class="ejemplo">
+                <p class="pregunta" set:html={t(lang, `herramientas.ej${n}.pregunta`)} />
+                <p class="hace" set:html={t(lang, `herramientas.ej${n}.hace`)} />
+                <p class="obtiene" set:html={t(lang, `herramientas.ej${n}.obtiene`)} />
+                <p class="herramienta" set:html={t(lang, `herramientas.ej${n}.herramienta`)} />
+              </li>
+            ))}
+          </ol>
+          {grupo === 'varios' && <FigLlegada lang={lang} id="llegada" />}
+        </div>
+      ))}
+      <p class="cierre nota" set:html={t(lang, 'herramientas.ejemplos.cierre')} />
+    </div>
+  </section>
+
+  {/* 9.3 · Construir o reproducir un corpus */}
+  <section class="seccion" id="skills" aria-labelledby="skills-t">
+    <div class="contenedor">
+      <h2 id="skills-t" set:html={t(lang, 'herramientas.skills.titulo')} />
+      <p class="lede" set:html={t(lang, 'herramientas.skills.que')} />
+      <p class="medida" set:html={t(lang, 'herramientas.skills.recorrido')} />
+      <h3 set:html={t(lang, 'herramientas.skills.quien.titulo')} />
+      <div class="para-quien">
+        <p set:html={t(lang, 'herramientas.skills.quien.investigacion')} />
+        <p set:html={t(lang, 'herramientas.skills.quien.parlamento')} />
+      </div>
+      <p class="botones"><a class="boton" href={url(lang, PAGINAS.metodo)} set:html={rotuloVer} /></p>
+      <div class="con-codigo medida"><Fragment set:html={conCodigo('herramientas.skills.pide')} /></div>
+      <p class="nota medida" set:html={noes.texto} />
+      {noes.botones && <p class="botones" set:html={noes.botones} />}
+    </div>
+  </section>
+
+  {/* 9.4 · Licencia y cita */}
+  <div class="seccion" id="licencia">
+    <div class="contenedor">
+      <p class="medida" set:html={t(lang, 'herramientas.licencia')} />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .portada { padding-block: clamp(2.5rem, 7vw, 6rem) clamp(1.5rem, 4vw, 3rem); }
+  .portada h1 { font-size: var(--fs-h1); margin-bottom: .3em; }
+  h3 { font: 700 var(--fs-h3)/1.15 var(--display); margin: 2rem 0 .6rem; }
+  .medida { max-width: var(--measure); }
+  /* minmax(0, …) y min-width: 0: sin ellos, el bloque de código —que no parte líneas— ensancha la columna y la página. */
+  .columnas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .principal, .lateral { min-width: 0; }
+  .principal > h2 { margin-bottom: .5em; }
+  @media (min-width: 62rem) { .columnas { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 4rem; align-items: start; } }
+  .principal > :global(p), .lateral > :global(p) { max-width: var(--measure); }
+  .con-codigo { min-width: 0; margin: .4rem 0 1rem; }
+  .con-codigo :global(p) { max-width: var(--measure); }
+  .con-codigo :global(pre) { margin: .6rem 0 0; font-size: .82rem; white-space: pre; }
+  .botones { display: flex; flex-wrap: wrap; gap: .75rem; margin: .6rem 0 1.2rem; max-width: none; }
+  .lista :global(ul) { margin: 0; padding-left: 1.1rem; }
+  .lista :global(li) { margin-bottom: .45em; max-width: var(--measure); }
+  .noes { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--ink); font-style: italic; }
+
+  .grupo { margin-top: clamp(2rem, 4vw, 3rem); }
+  .grupo .kicker { margin: 0 0 1rem; }
+  .ejemplos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+  @media (min-width: 56rem) { .ejemplos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .ejemplo { border-top: 2px solid var(--ink); padding-top: 1rem; display: flex; flex-direction: column; gap: .55rem; min-width: 0; }
+  .ejemplo p { margin: 0; max-width: none; }
+  .pregunta { font: 600 1.08rem/1.3 var(--display); color: var(--ink); }
+  .hace { font-size: var(--fs-small); color: var(--ink-2); }
+  .hace::before { content: '→ '; color: var(--mute); }
+  .obtiene { line-height: 1.45; }
+  .herramienta { margin-top: auto !important; padding-top: .3rem; font-size: .78rem; color: var(--mute); }
+  .cierre { margin-top: 2.5rem; max-width: var(--measure); }
+  .para-quien { display: grid; gap: 1rem 3rem; max-width: 62rem; }
+  @media (min-width: 56rem) { .para-quien { grid-template-columns: 1fr 1fr; } }
+  .para-quien p { margin: 0; }
+  .para-quien + .con-codigo { margin-top: 1.75rem; }
+</style>

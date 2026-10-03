@@ -4,11 +4,12 @@
  * investigador, 2026-09-21), con el tamaño del archivo dentro de cada una. Se dibujan como una escalera de
  * tres peldaños —sin programar · R o Python básico · métodos de texto—, no como tres tarjetas.
  *
- * El aviso del formulario va SIEMPRE ENCIMA de los enlaces, nunca en una nota emergente: quien llega a
- * Harvard Dataverse tiene que saber antes del clic que le pedirán cinco datos.
+ * Harvard Dataverse no pide datos para descargar desde el 2026-10-03 (guestbook desactivado): ya no va ningún
+ * aviso encima de los enlaces.
  *
  *   familia="inicio" → inicio.empezar.salida1-3  (una unidad: «**Nombre.** texto con [enlaces]»)
- *   familia="usar"   → usar.empezar.s1-3.titulo + .texto  (el texto acaba en su línea de [botones])
+ *   familia="usar"   → usar.empezar.s1-4.titulo + .texto  (el texto acaba en su línea de [botones]); la cuarta,
+ *                      «Con un asistente de IA», lleva a Herramientas
  * Los encabezados de la sección (título, entrada, cierre) son de cada página, no de este componente.
  */
 import { t, tEnlaces, existe } from '../lib/i18n';
@@ -60,6 +61,7 @@ const salidas: Salida[] = familia === 'inicio'
       [ENLACES.explorador, DATOS_FIGURAS],
       [INDICE_PAISES],
       [LISTA_DOI],
+      [url(lang, PAGINAS.herramientas)],
     ].map((destinos, i) => {
       const [texto, botones] = partir(enOtraPestana(tEnlaces(lang, `usar.empezar.s${i + 1}.texto`, destinos)), anteLosBotones);
       return { titulo: t(lang, `usar.empezar.s${i + 1}.titulo`), texto, botones: botones.replace(/<a /g, '<a class="boton secundario" ') };
@@ -69,12 +71,6 @@ const salidas: Salida[] = familia === 'inicio'
 const avisoIdioma = lang !== 'es' && existe(`comun.idioma.aviso.${lang}`) ? t(lang, `comun.idioma.aviso.${lang}`) : '';
 ---
 <div class="salidas" data-familia={familia}>
-  <div class="aviso">
-    <p set:html={t(lang, 'comun.fija.formulario')} />
-    {/* El motivo es un dato pendiente del investigador: mientras falte, la vista previa lo enseña como pendiente. */}
-    {existe('comun.fija.formulario.motivo') && <p class="nota" set:html={t(lang, 'comun.fija.formulario.motivo')} />}
-  </div>
-
   <ol class="peldanos" role="list">
     {salidas.map((s, i) => (
       <li class="salida">

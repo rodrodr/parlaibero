@@ -78,3 +78,25 @@ explorador.construccion.sv,3.7,seg,EXT,diaries_explorer/explorer_src/README.md,2
 explorador.construccion.br,82,seg,EXT,diaries_explorer/explorer_src/README.md,2026-09-07
 explorador.menciones.precision.pct,0.8748137108792846,pct,EXT,diaries_explorer/explorer_src/README.md,2026-09-07
 explorador.hitos.n,751,int,EXT,diaries_explorer/explorer_src/datos/hitos_parlaibero.json,2026-09-07
+ej1.picos,"{""es"": ""2017, 2018, 2020 y 2022"", ""en"": ""2017, 2018, 2020, and 2022"", ""pt"": ""2017, 2018, 2020 e 2022""}",i18n,MCP,"parlaibero-mcp 0.2.1 · ngram_viewer(""vacancia"", PE): los cuatro años de mayor frecuencia por millón de palabras, sin años de base escasa",2026-10-03
+ej2.desde,2014,year,MCP,año de la reforma constitucional de paridad en candidaturas (fijado en la copy),2026-10-03
+ej2.f,74.76,ratio,MCP,"parlaibero-mcp 0.2.1 · term_frequency(""paridad"", MX, desde 2014, by=""sex"") → F, por millón de palabras",2026-10-03
+ej2.m,22.25,ratio,MCP,"parlaibero-mcp 0.2.1 · term_frequency(""paridad"", MX, desde 2014, by=""sex"") → M, por millón de palabras",2026-10-03
+ej3.desde,2016,year,MCP,periodo del ejemplo; acaba en 2023 porque después entran palabras en catalán,2026-10-03
+ej3.hasta,2023,year,MCP,ídem,2026-10-03
+ej3.con,"{""es"": ""votación, votos y pausa"", ""en"": ""votación, votos, and pausa"", ""pt"": ""votación, votos e pausa""}",i18n,MCP,"parlaibero-mcp 0.2.1 · distinctive_words(sex F/M, ES 2016-2023): las tres primeras no gramaticales",2026-10-03
+ej3.sin,"{""es"": ""mujeres, violencia, personas y igualdad"", ""en"": ""mujeres, violencia, personas, and igualdad"", ""pt"": ""mujeres, violencia, personas e igualdad""}",i18n,MCP,"parlaibero-mcp 0.2.1 · distinctive_words(sex F/M, ES 2016-2023, exclude_chair): las cuatro primeras no gramaticales",2026-10-03
+ej4.n,13,int,MCP,"parlaibero-mcp 0.2.1 · term_counter(""feminicidio+femicidio"", 13 cámaras latinoamericanas)",2026-10-03
+ej4.primera,2001,year,MCP,ídem: la primera aparición más temprana,2026-10-03
+ej4.ultima,2018,year,MCP,ídem: la primera aparición más tardía,2026-10-03
+ej4.gt_corte,2009,year,MCP,"parlaibero-mcp 0.2.1 · ngram_viewer(""feminicidio"", GT): último año con al menos una aparición por millón de palabras; después, por debajo de una todos los años",2026-10-03
+ej5.anio,2019,year,MCP,"parlaibero-mcp 0.2.1 · ngram_viewer(cambio climático y sus formas portuguesas, 16 cámaras, 2000-2023, por país): año en que más cámaras tienen su máximo",2026-10-03
+ej5.n_pico,5,int,MCP,ídem: cámaras con el máximo ese año,2026-10-03
+ej6.pct_largos,0.544,pct,MCP,"parlaibero-mcp 0.2.1 · coverage(AR): palabras de habla en turnos de más de 10,000 palabras",2026-10-03
+ej6.anio,2010,year,MCP,"año ilustrativo, fijado al redactar la copy",2026-10-03
+ej6.antes,18.588,ratio,MCP,"parlaibero-mcp 0.2.1 · ngram_viewer(""corrupción"", AR, 2010)",2026-10-03
+ej6.despues,31.322,ratio,MCP,"parlaibero-mcp 0.2.1 · ngram_viewer(""corrupción"", AR, 2010, max_turn_words=10000)",2026-10-03
+mcp.disco,28584057128,bytes,MCP,parlaibero-mcp 0.2.1 · suma de los archivos publicados de los 16 conjuntos + tamaño de la base DuckDB,2026-10-03
+skills.n,21,int,MCP,parlaibero-tools/skills/diaries-*/SKILL.md,2026-10-03
+skills.pipeline_n,13,int,MCP,parlaibero-tools/skills/diaries-lib/install.sh → PIPELINE_SKILLS,2026-10-03
+skills.control_n,8,int,MCP,parlaibero-tools/skills/diaries-lib/install.sh → CONTROL_SKILLS,2026-10-03

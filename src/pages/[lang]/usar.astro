@@ -3,7 +3,7 @@
  * USAR LOS DATOS (copy §6). Del «por dónde empiezo» a la cita, en el orden en que se usa la base.
  *  · Anclas estables (otras páginas enlazan aquí): #empezar · #camino · #descargas · #paquete · #columnas ·
  *    #padron · #codigo · #citar · #contacto.
- *  · El aviso del formulario va SIEMPRE por encima de cualquier enlace a Dataverse: por eso la lista de las
+ *  · Hasta el 2026-10-03 el aviso del formulario iba por encima de cualquier enlace a Dataverse: por eso la lista de las
  *    cámaras con su DOI cuelga del paso 3 («Descargue un archivo»), después del paso 2 («Antes del clic»).
  *  · Las citas (texto, BibTeX y RIS) se generan en el build desde PAISES; aquí no se teclea ninguna.
  */
@@ -42,7 +42,6 @@ function conBotones(clave: string): { html: string; botones: string[] } {
 const paso3 = conBotones('usar.camino.p3');
 const PESO_MAX = Math.max(...PAISES.map((p) => p.csv_bytes));
 const PESO_MIN = Math.min(...PAISES.map((p) => p.csv_bytes));
-const MOTIVO = 'comun.fija.formulario.motivo';
 const avisoIdioma = lang === 'es' ? null : t(lang, `comun.idioma.aviso.${lang}`);
 
 // ── 6.3 · los archivos de cada descarga, con sus nombres reales (comprobados en el depósito) ──
@@ -147,7 +146,7 @@ if (ESTRICTO && contacto.botones.some((_b, i) => !destinosContacto[i])) throw ne
     <h1 set:html={t(lang, 'usar.titulo')} />
   </header>
 
-  {/* 6.1 · Por dónde empezar. Las tres salidas, con el aviso del formulario encima, son del componente Salidas. */}
+  {/* 6.1 · Por dónde empezar. Las cuatro salidas son del componente Salidas. */}
   <section class="seccion primera" id="empezar" aria-labelledby="empezar-t">
     <div class="contenedor">
       <h2 id="empezar-t" set:html={t(lang, 'usar.empezar.titulo')} />
@@ -163,10 +162,6 @@ if (ESTRICTO && contacto.botones.some((_b, i) => !destinosContacto[i])) throw ne
       <h2 id="camino-t" set:html={t(lang, 'usar.camino.titulo')} />
       <ol class="pasos" role="list">
         <li><p set:html={t(lang, 'usar.camino.p1')} /></li>
-        <li>
-          <p set:html={t(lang, 'usar.camino.p2')} />
-          {existe(MOTIVO) && <p class="nota" set:html={t(lang, MOTIVO)} />}
-        </li>
         <li>
           <Fragment set:html={paso3.html} />
           <div class="descargas-marco" id="descargas">

@@ -12,7 +12,7 @@ export function url(lang: Lang, ruta = ''): string {
 /** Recurso estático de `public/`. `recurso('datos/cobertura.csv')` */
 export const recurso = (ruta: string) => `${BASE}/${ruta.replace(/^\//, '')}`;
 
-/** Las seis plantillas. Las rutas son iguales en las tres lenguas: solo cambia el prefijo. */
+/** Las ocho plantillas. Las rutas son iguales en las tres lenguas: solo cambia el prefijo. */
 export const PAGINAS = {
   inicio: '',
   paises: 'paises',
@@ -20,4 +20,6 @@ export const PAGINAS = {
   usar: 'usar',
   instituciones: 'instituciones',
   explorador: 'explorador',
+  herramientas: 'herramientas',
+  metodo: 'herramientas/skills',
 } as const;

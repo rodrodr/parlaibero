@@ -11,7 +11,7 @@ import { readFileSync } from 'node:fs';
  * Se prueba en los dos anchos donde el sitio va a dos columnas (justo por encima del corte y en escritorio).
  */
 const paises = JSON.parse(readFileSync(new URL('../src/data/paises.json', import.meta.url), 'utf8')) as { iso: string }[];
-const RUTAS = ['', 'paises/', `paises/${paises[0].iso}/`, 'metodologia/', 'usar/', 'instituciones/', 'explorador/'];
+const RUTAS = ['', 'paises/', `paises/${paises[0].iso}/`, 'metodologia/', 'usar/', 'instituciones/', 'explorador/', 'herramientas/', 'herramientas/skills/'];
 const ANCHOS = [{ width: 1000, height: 700 }, { width: 1366, height: 768 }];
 
 for (const viewport of ANCHOS) {

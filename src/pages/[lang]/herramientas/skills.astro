@@ -1,0 +1,170 @@
+---
+/**
+ * EL MÉTODO, PASO A PASO (copy §10, aprobado el 2026-10-03; opción 3 de docs/05_NARRATIVA_herramientas.md).
+ * Cómo se convierte un Diario de sesiones en la tabla de turnos de palabra, contado para quien investiga o trabaja en
+ * un parlamento. La documentación técnica (fórmulas, umbrales, opciones) se queda en el repositorio y se enlaza.
+ *  · El recorrido es la figura: cinco fases y, en cada una, sus pasos. El número de cada paso lo pone CSS (contador),
+ *    no el HTML: así no es una cifra tecleada. Que haya tantos pasos como dice `skills.pipeline_n` se comprueba aquí.
+ *  · El nombre del comando (`/diaries-…`) sale del código, no del copy: es un identificador, no un texto traducible.
+ *  · Anclas estables: #que · #recorrido · #confianza · #control · #decisiones · #empezar.
+ */
+import Base from '../../../layouts/Base.astro';
+import { t, plano, rotulo } from '../../../lib/i18n';
+import { conCodigo, conBotones } from '../../../lib/bloques';
+import { url, PAGINAS } from '../../../lib/rutas';
+import { rutasPorIdioma, type Lang } from '../../../lib/idiomas';
+import { ENLACES } from '../../../config/enlaces';
+import CIFRAS from '../../../data/cifras.json';
+
+export const getStaticPaths = rutasPorIdioma;
+const lang = Astro.params.lang as Lang;
+
+// El orden es el del instalador (PIPELINE_SKILLS); las fases agrupan, no reordenan.
+const FASES: [string, string[]][] = [
+  ['preparar', ['bootstrap']],
+  ['texto', ['ocr', 'extract', 'correct']],
+  ['sesion', ['meta', 'dedupe', 'tag', 'matrix']],
+  ['personas', ['deputies', 'match', 'merge']],
+  ['publicar', ['standardize', 'document']],
+];
+const CONTROL = ['status', 'review', 'feedback', 'decide', 'validate', 'report', 'teach', 'refine'];
+const C = CIFRAS as Record<string, { v: unknown }>;
+const nPasos = FASES.reduce((n, [, p]) => n + p.length, 0);
+if (nPasos !== C['skills.pipeline_n']?.v) throw new Error(`La figura tiene ${nPasos} pasos y skills.pipeline_n dice ${C['skills.pipeline_n']?.v}.`);
+if (CONTROL.length !== C['skills.control_n']?.v) throw new Error(`La lista tiene ${CONTROL.length} comandos de control y skills.control_n dice ${C['skills.control_n']?.v}.`);
+
+const doc = conBotones(lang, 'skills.empezar.doc', [ENLACES.herramientas]);
+const ESTADOS = [['auto', '●'], ['flag', '◐'], ['halt', '✕']] as const;
+---
+<Base lang={lang} ruta={PAGINAS.metodo} titulo={plano(lang, 'skills.meta.titulo')} descripcion={plano(lang, 'skills.meta.descripcion')}>
+  <header class="contenedor portada">
+    <p class="miga"><a href={url(lang, PAGINAS.herramientas)} set:html={'← ' + rotulo(lang, 'comun.nav.herramientas')} /></p>
+    <h1 set:html={t(lang, 'skills.titulo')} />
+    <p class="lede" set:html={t(lang, 'skills.entradilla')} />
+  </header>
+
+  <section class="seccion primera" id="que" aria-labelledby="que-t">
+    <div class="contenedor medida">
+      <h2 id="que-t" set:html={t(lang, 'skills.que.titulo')} />
+      {/* Qué es una skill: la palabra no se traduce (es la de todos los arneses), así que se define aquí. */}
+      <p class="lede" set:html={t(lang, 'skills.que.definicion')} />
+      <p set:html={t(lang, 'skills.que.texto')} />
+      <p set:html={t(lang, 'skills.que.reparto')} />
+      <p class="persona" set:html={t(lang, 'skills.que.persona')} />
+    </div>
+  </section>
+
+  <section class="seccion" id="recorrido" aria-labelledby="recorrido-t">
+    <div class="contenedor">
+      <h2 id="recorrido-t" set:html={t(lang, 'skills.recorrido.titulo')} />
+      <p class="lede" set:html={t(lang, 'skills.recorrido.entrada')} />
+      <ol class="fases" role="list">
+        {FASES.map(([fase, pasos]) => (
+          <li class="fase">
+            <h3 class="fase-t kicker" set:html={t(lang, `skills.fase.${fase}`)} />
+            <ol class="pasos" role="list">
+              {pasos.map((p) => (
+                <li class="paso">
+                  <p set:html={t(lang, `skills.paso.${p}`)} />
+                  <code class="comando">/diaries-{p}</code>
+                </li>
+              ))}
+            </ol>
+          </li>
+        ))}
+      </ol>
+      <p class="nota orden" set:html={t(lang, 'skills.recorrido.orden')} />
+    </div>
+  </section>
+
+  <section class="seccion" id="confianza" aria-labelledby="confianza-t">
+    <div class="contenedor">
+      <h2 id="confianza-t" set:html={t(lang, 'skills.confianza.titulo')} />
+      <p class="lede" set:html={t(lang, 'skills.confianza.texto')} />
+      <ul class="estados" role="list">
+        {ESTADOS.map(([e, marca]) => (
+          <li class={`estado ${e}`}><span class="marca" aria-hidden="true">{marca}</span><p set:html={t(lang, `skills.confianza.${e}`)} /></li>
+        ))}
+      </ul>
+      <p class="medida" set:html={t(lang, 'skills.confianza.umbrales')} />
+    </div>
+  </section>
+
+  <section class="seccion" id="control" aria-labelledby="control-t">
+    <div class="contenedor">
+      <h2 id="control-t" set:html={t(lang, 'skills.control.titulo')} />
+      <p class="lede" set:html={t(lang, 'skills.control.entrada')} />
+      <ul class="control" role="list">
+        {CONTROL.map((c) => (
+          <li><p set:html={t(lang, `skills.control.${c}`)} /><code class="comando">/diaries-{c}</code></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="decisiones" aria-labelledby="decisiones-t">
+    <div class="contenedor medida">
+      <h2 id="decisiones-t" set:html={t(lang, 'skills.decisiones.titulo')} />
+      <p class="lede" set:html={t(lang, 'skills.decisiones.texto')} />
+      <p set:html={t(lang, 'skills.decisiones.superadas')} />
+    </div>
+  </section>
+
+  <section class="seccion" id="empezar" aria-labelledby="empezar-t">
+    <div class="contenedor medida">
+      <h2 id="empezar-t" set:html={t(lang, 'skills.empezar.titulo')} />
+      <div class="con-codigo"><Fragment set:html={conCodigo(lang, 'skills.empezar.texto')} /></div>
+      <p set:html={t(lang, 'skills.empezar.guia')} />
+      <p class="nota" set:html={t(lang, 'skills.empezar.pide')} />
+      <p set:html={doc.texto} />
+      {doc.botones && <p class="botones" set:html={doc.botones} />}
+      <p class="noes" set:html={t(lang, 'skills.empezar.noes')} />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .portada { padding-block: clamp(2rem, 6vw, 5rem) clamp(1.5rem, 4vw, 3rem); }
+  .portada h1 { font-size: var(--fs-h1); margin-bottom: .3em; }
+  .miga { margin: 0 0 1rem; font: 600 var(--fs-small)/1.3 var(--display); }
+  .miga a { color: var(--accent); text-decoration: none; }
+  .miga a:hover { text-decoration: underline; }
+  /* La medida limita el TEXTO, no el contenedor: un contenedor estrecho se centraría y la sección quedaría desplazada. */
+  .medida, .contenedor.medida > * { max-width: var(--measure); }
+  .contenedor.medida { max-width: var(--ancho); }
+  .persona { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--accent); font-style: italic; }
+  .comando { display: inline-block; margin-top: .35rem; font-size: .76rem; color: var(--mute); }
+
+  /* El recorrido: cinco fases; dentro, los pasos numerados con un contador que corre por toda la lista. */
+  .fases { list-style: none; margin: 2rem 0 0; padding: 0; counter-reset: paso; display: grid; gap: 0; }
+  .fase { display: grid; gap: .5rem 2rem; padding: 1.4rem 0; border-top: 2px solid var(--ink); }
+  .fase-t { margin: 0; }
+  .pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem 1.5rem; }
+  .paso { counter-increment: paso; position: relative; padding-left: 2.6rem; min-width: 0; }
+  .paso::before {
+    content: counter(paso); position: absolute; left: 0; top: .05rem; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+    display: grid; place-items: center; font: 700 .85rem/1 var(--display); color: var(--accent-ink); background: var(--accent);
+  }
+  .paso p { margin: 0; max-width: 32rem; }
+  @media (min-width: 56rem) {
+    .fase { grid-template-columns: 12rem 1fr; align-items: start; }
+    .pasos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .orden { margin-top: 1.5rem; max-width: var(--measure); padding-left: 1rem; border-left: 3px solid var(--hair); }
+
+  .estados { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 1rem; }
+  @media (min-width: 56rem) { .estados { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .estado { border-top: 2px solid var(--ink); padding-top: .8rem; display: grid; grid-template-columns: auto 1fr; gap: .7rem; align-items: start; }
+  .estado p { margin: 0; }
+  .marca { font: 700 1.3rem/1 var(--display); color: var(--accent); }
+
+  .control { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1rem 2rem; }
+  @media (min-width: 56rem) { .control { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .control li { border-top: 1px solid var(--hair); padding-top: .7rem; min-width: 0; }
+  .control p { margin: 0; }
+
+  .con-codigo { min-width: 0; margin: .4rem 0 1rem; }
+  .con-codigo :global(pre) { margin: .6rem 0 0; font-size: .82rem; white-space: pre; }
+  .botones { display: flex; flex-wrap: wrap; gap: .75rem; margin: .6rem 0 1.2rem; max-width: none; }
+  .noes { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--ink); font-style: italic; }
+</style>

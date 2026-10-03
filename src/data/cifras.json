@@ -583,5 +583,176 @@
   "clave": "EXT",
   "f": "diaries_explorer/explorer_src/datos/hitos_parlaibero.json",
   "d": "2026-09-07"
+ },
+ "ej1.picos": {
+  "v": {
+   "es": "2017, 2018, 2020 y 2022",
+   "en": "2017, 2018, 2020, and 2022",
+   "pt": "2017, 2018, 2020 e 2022"
+  },
+  "t": "i18n",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · ngram_viewer(\"vacancia\", PE): los cuatro años de mayor frecuencia por millón de palabras, sin años de base escasa",
+  "d": "2026-10-03"
+ },
+ "ej2.desde": {
+  "v": 2014,
+  "t": "year",
+  "clave": "MCP",
+  "f": "año de la reforma constitucional de paridad en candidaturas (fijado en la copy)",
+  "d": "2026-10-03"
+ },
+ "ej2.f": {
+  "v": 74.76,
+  "t": "ratio",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · term_frequency(\"paridad\", MX, desde 2014, by=\"sex\") → F, por millón de palabras",
+  "d": "2026-10-03",
+  "n": 3500,
+  "den": 46819329
+ },
+ "ej2.m": {
+  "v": 22.25,
+  "t": "ratio",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · term_frequency(\"paridad\", MX, desde 2014, by=\"sex\") → M, por millón de palabras",
+  "d": "2026-10-03",
+  "n": 729,
+  "den": 32769906
+ },
+ "ej3.desde": {
+  "v": 2016,
+  "t": "year",
+  "clave": "MCP",
+  "f": "periodo del ejemplo; acaba en 2023 porque después entran palabras en catalán",
+  "d": "2026-10-03"
+ },
+ "ej3.hasta": {
+  "v": 2023,
+  "t": "year",
+  "clave": "MCP",
+  "f": "ídem",
+  "d": "2026-10-03"
+ },
+ "ej3.con": {
+  "v": {
+   "es": "votación, votos y pausa",
+   "en": "votación, votos, and pausa",
+   "pt": "votación, votos e pausa"
+  },
+  "t": "i18n",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · distinctive_words(sex F/M, ES 2016-2023): las tres primeras no gramaticales",
+  "d": "2026-10-03"
+ },
+ "ej3.sin": {
+  "v": {
+   "es": "mujeres, violencia, personas y igualdad",
+   "en": "mujeres, violencia, personas, and igualdad",
+   "pt": "mujeres, violencia, personas e igualdad"
+  },
+  "t": "i18n",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · distinctive_words(sex F/M, ES 2016-2023, exclude_chair): las cuatro primeras no gramaticales",
+  "d": "2026-10-03"
+ },
+ "ej4.n": {
+  "v": 13,
+  "t": "int",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · term_counter(\"feminicidio+femicidio\", 13 cámaras latinoamericanas)",
+  "d": "2026-10-03"
+ },
+ "ej4.primera": {
+  "v": 2001,
+  "t": "year",
+  "clave": "MCP",
+  "f": "ídem: la primera aparición más temprana",
+  "d": "2026-10-03"
+ },
+ "ej4.ultima": {
+  "v": 2018,
+  "t": "year",
+  "clave": "MCP",
+  "f": "ídem: la primera aparición más tardía",
+  "d": "2026-10-03"
+ },
+ "ej4.gt_corte": {
+  "v": 2009,
+  "t": "year",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · ngram_viewer(\"feminicidio\", GT): último año con al menos una aparición por millón de palabras; después, por debajo de una todos los años",
+  "d": "2026-10-03"
+ },
+ "ej5.anio": {
+  "v": 2019,
+  "t": "year",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · ngram_viewer(cambio climático y sus formas portuguesas, 16 cámaras, 2000-2023, por país): año en que más cámaras tienen su máximo",
+  "d": "2026-10-03"
+ },
+ "ej5.n_pico": {
+  "v": 5,
+  "t": "int",
+  "clave": "MCP",
+  "f": "ídem: cámaras con el máximo ese año",
+  "d": "2026-10-03"
+ },
+ "ej6.pct_largos": {
+  "v": 0.544,
+  "t": "pct",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · coverage(AR): palabras de habla en turnos de más de 10,000 palabras",
+  "d": "2026-10-03",
+  "dec": 0
+ },
+ "ej6.anio": {
+  "v": 2010,
+  "t": "year",
+  "clave": "MCP",
+  "f": "año ilustrativo, fijado al redactar la copy",
+  "d": "2026-10-03"
+ },
+ "ej6.antes": {
+  "v": 18.588,
+  "t": "ratio",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · ngram_viewer(\"corrupción\", AR, 2010)",
+  "d": "2026-10-03"
+ },
+ "ej6.despues": {
+  "v": 31.322,
+  "t": "ratio",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · ngram_viewer(\"corrupción\", AR, 2010, max_turn_words=10000)",
+  "d": "2026-10-03"
+ },
+ "mcp.disco": {
+  "v": 28584057128,
+  "t": "bytes",
+  "clave": "MCP",
+  "f": "parlaibero-mcp 0.2.1 · suma de los archivos publicados de los 16 conjuntos + tamaño de la base DuckDB",
+  "d": "2026-10-03"
+ },
+ "skills.n": {
+  "v": 21,
+  "t": "int",
+  "clave": "MCP",
+  "f": "parlaibero-tools/skills/diaries-*/SKILL.md",
+  "d": "2026-10-03"
+ },
+ "skills.pipeline_n": {
+  "v": 13,
+  "t": "int",
+  "clave": "MCP",
+  "f": "parlaibero-tools/skills/diaries-lib/install.sh → PIPELINE_SKILLS",
+  "d": "2026-10-03"
+ },
+ "skills.control_n": {
+  "v": 8,
+  "t": "int",
+  "clave": "MCP",
+  "f": "parlaibero-tools/skills/diaries-lib/install.sh → CONTROL_SKILLS",
+  "d": "2026-10-03"
  }
 }

@@ -4,11 +4,11 @@
  * `ficha.antes.intro`). Directiva del 2026-09-21: en divulgación no se nombra a nadie que figure en los datos, y las
  * limitaciones y el informe del proceso nombran a parlamentarios. Se leen en Harvard Dataverse, junto al conjunto.
  *
- * El copy cierra la unidad con su enlace entre corchetes. Aquí se separa del texto para poner ENCIMA el aviso del
- * formulario: descargar cualquier archivo del conjunto —también la documentación— pasa por él, y quien hace clic
- * tiene que saberlo antes. Abre en otra pestaña: el lector viene a leer un documento y vuelve a la ficha.
+ * El copy cierra la unidad con su enlace entre corchetes; aquí se separa del texto. (Hasta el 2026-10-03 llevaba
+ * encima el aviso del formulario de Dataverse; el guestbook está desactivado y se retiró.) Abre en otra pestaña: el
+ * lector viene a leer un documento y vuelve a la ficha.
  */
-import { t, tEnlaces, plano, existe } from '../../lib/i18n';
+import { tEnlaces, plano, existe } from '../../lib/i18n';
 import { ENLACES } from '../../config/enlaces';
 import type { Pais } from '../../lib/cifras';
 import type { Lang } from '../../lib/idiomas';
@@ -36,7 +36,6 @@ const nota = plano(lang, existe(PESTANA) ? PESTANA : 'comun.enlace.dataverse');
 ---
 <p class:list={['texto', { lede: entradilla }]} set:html={texto} />
 <div class="a-dataverse">
-  <p class="nota aviso" set:html={t(lang, 'comun.fija.formulario')} />
   <p class="enlace">
     <a href={destino} target="_blank" rel="noopener external" data-todo-copy={existe(PESTANA) ? undefined : PESTANA}>
       <Fragment set:html={etiqueta} /><span aria-hidden="true">↗</span><span class="sr-only">. {nota}</span>
@@ -48,7 +47,7 @@ const nota = plano(lang, existe(PESTANA) ? PESTANA : 'comun.enlace.dataverse');
   /* La fuente depositada trae su URL: una dirección larga no debe ensanchar la página. */
   .texto { overflow-wrap: anywhere; }
   .a-dataverse { margin-top: 1.1rem; max-width: 44rem; }
-  /* El mismo filete que el aviso de la descarga: es la misma advertencia, ante el mismo formulario. */
+  /* El mismo filete que el resto de avisos del sitio. */
   .aviso { margin: 0 0 .7rem; border-left: 3px solid var(--ink); padding-left: clamp(.9rem, 2vw, 1.4rem); }
   .enlace { margin: 0; font: 700 var(--fs-small)/1.2 var(--display); }
   .enlace span[aria-hidden] { margin-left: .25em; }

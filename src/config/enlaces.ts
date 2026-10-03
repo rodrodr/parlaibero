@@ -3,6 +3,7 @@ export const ENLACES = {
   coleccion: 'https://dataverse.harvard.edu/dataverse/parlaibero',
   explorador: 'https://rodrodr.github.io/parlaibero-explorer/',
   repositorio: 'https://github.com/rodrodr/parlaibero',
+  herramientas: 'https://github.com/rodrodr/parlaibero-tools',
   erratas: 'https://github.com/rodrodr/parlaibero/issues',
   licencia: 'https://creativecommons.org/licenses/by/4.0/',
   aei: 'https://www.aei.gob.es/',
@@ -14,8 +15,8 @@ export const ENLACES = {
  * Datos que solo puede dar el investigador (anexo C del copy). Mientras valgan `null`, el sitio los
  * pinta como «pendiente» en la vista previa y el build de publicación (STRICT=1) FALLA.
  *
- * El MOTIVO del formulario (duda 5) NO va aquí: es una frase para el lector y se traduce, así que se escribe en el
- * copy, en la clave `comun.fija.formulario.motivo` de las tres lenguas, en lugar de su `{{PENDIENTE: …}}`. Una
+ * (El MOTIVO del formulario vivía en el copy, `comun.fija.formulario.motivo`; se retiró el 2026-10-03 con el
+ * guestbook de Dataverse.) Una
  * entrada en esta lista no desbloqueaba nada, porque ningún marcador del copy la nombra.
  */
 export const PENDIENTES_DEL_INVESTIGADOR: Record<string, string | null> = {

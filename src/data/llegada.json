@@ -1,0 +1,72 @@
+{
+ "medido_el": "2026-10-03",
+ "mcp": "0.2.1",
+ "termino": "feminicidio+femicidio",
+ "paises": [
+  {
+   "iso": "cr",
+   "anio": 2001,
+   "ocurrencias": 470
+  },
+  {
+   "iso": "do",
+   "anio": 2002,
+   "ocurrencias": 121
+  },
+  {
+   "iso": "pa",
+   "anio": 2002,
+   "ocurrencias": 408
+  },
+  {
+   "iso": "mx",
+   "anio": 2003,
+   "ocurrencias": 3278
+  },
+  {
+   "iso": "gt",
+   "anio": 2004,
+   "ocurrencias": 284
+  },
+  {
+   "iso": "cl",
+   "anio": 2005,
+   "ocurrencias": 1186
+  },
+  {
+   "iso": "pe",
+   "anio": 2007,
+   "ocurrencias": 773
+  },
+  {
+   "iso": "uy",
+   "anio": 2008,
+   "ocurrencias": 296
+  },
+  {
+   "iso": "co",
+   "anio": 2008,
+   "ocurrencias": 405
+  },
+  {
+   "iso": "ar",
+   "anio": 2009,
+   "ocurrencias": 431
+  },
+  {
+   "iso": "ec",
+   "anio": 2011,
+   "ocurrencias": 1764
+  },
+  {
+   "iso": "py",
+   "anio": 2016,
+   "ocurrencias": 82
+  },
+  {
+   "iso": "sv",
+   "anio": 2018,
+   "ocurrencias": 133
+  }
+ ]
+}

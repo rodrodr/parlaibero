@@ -4,7 +4,7 @@
  * altura —pregunta · lo que se lleva · cómo usarlo bien · cómo citar—, y un cierre a ancho completo.
  *  · La altura común la da `subgrid`: cada bloque de una columna comparte fila con su par de la otra. En móvil
  *    se apilan, con el congreso primero (es el orden del documento).
- *  · El aviso del formulario va dentro del paso 1, por ENCIMA de la lista de cámaras con su DOI.
+ *  · El paso 1 lleva la lista de cámaras con su DOI (el aviso del formulario se retiró el 2026-10-03).
  *  · La referencia de la financiación NO se repite en el cierre: texto y logotipos son un bloque indivisible,
  *    y ya van en el pie (nota de diseño del copy).
  */
@@ -163,6 +163,7 @@ const destinoContacto = hrefContacto() ?? SIN_DESTINO;
         <p set:html={t(lang, 'instituciones.cierre.quien')} />
         <p set:html={t(lang, 'instituciones.cierre.licencia')} />
         <p set:html={t(lang, 'instituciones.cierre.estabilidad')} />
+        <p set:html={remata(tEnlaces(lang, 'instituciones.cierre.construir', [url(lang, PAGINAS.herramientas)]))} />
         <p class="contacto" set:html={remata(tEnlaces(lang, 'instituciones.cierre.contacto', [destinoContacto]))} />
       </div>
     </div>

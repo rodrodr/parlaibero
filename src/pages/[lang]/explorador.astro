@@ -7,7 +7,7 @@
  *  · Las imágenes son capturas reales (src/assets/explorador/LEEME.md). La frase que dice de qué son
  *    (`explorador.img.ejemplo`) se dice UNA vez, ante la primera. La red de coocurrencias no tiene imagen porque el
  *    explorador no la dibuja: la calcula y la exporta.
- *  · El aviso del formulario va dentro del paso 1, por ENCIMA de los botones: el primero lleva a Dataverse.
+ *  · Los botones van debajo de los tres pasos; el primero lleva a Dataverse (sin aviso del formulario desde el 2026-10-03).
  *  · Todo enlace a la herramienta abre en otra pestaña, y lo dice (lib/remata.ts); en EN y PT lleva al lado el aviso
  *    de que su interfaz está solo en español (copy §1.6).
  *  · Sin franja de la AEI: es solo de Inicio. La mención completa va en el pie, como en todas las páginas.
@@ -16,7 +16,7 @@ import Base from '../../layouts/Base.astro';
 import BandaCTA from '../../components/BandaCTA.astro';
 import Captura from '../../components/Captura.astro';
 import { frases } from '../../components/inicio/frases';
-import { t, plano, rotulo, existe } from '../../lib/i18n';
+import { t, plano, rotulo } from '../../lib/i18n';
 import { url, PAGINAS } from '../../lib/rutas';
 import { rutasPorIdioma, type Lang } from '../../lib/idiomas';
 import { ENLACES } from '../../config/enlaces';
@@ -34,7 +34,6 @@ const lang = Astro.params.lang as Lang;
 
 const PREGUNTAS = [1, 2, 3, 4].map((n) => ({ pregunta: `explorador.p${n}.pregunta`, texto: `explorador.p${n}.texto` }));
 const PASOS = [1, 2, 3].map((n) => `explorador.empezar.paso${n}`);
-const MOTIVO = 'comun.fija.formulario.motivo';
 const avisoIdioma = lang === 'es' ? null : t(lang, `comun.idioma.aviso.${lang}`);
 
 // ── los tres botones de «Cómo empezar» ────────────────────────────────────────────────────
@@ -134,27 +133,20 @@ const [aDataverse, aPaises, aExplorador] = rotulos;
       </div>
     </section>
 
-    {/* 8.7 · Cómo empezar: tres pasos numerados; el aviso del formulario, en el paso 1, por encima de los botones */}
+    {/* 8.7 · Cómo empezar: tres pasos numerados y, debajo, los botones */}
     <section class="seccion empezar" id="empezar" aria-labelledby="empezar-t">
       <div class="contenedor">
         <h2 id="empezar-t" set:html={t(lang, 'explorador.empezar.titulo')} />
         <ol class="pasos" role="list">
-          {PASOS.map((clave, i) => (
+          {PASOS.map((clave) => (
             <li>
               <p set:html={t(lang, clave)} />
-              {i === 0 && (
-                <div class="aviso" id="aviso-formulario">
-                  <p set:html={t(lang, 'comun.fija.formulario')} />
-                  {/* El motivo es un dato pendiente del investigador: mientras falte, la vista previa lo enseña como pendiente. */}
-                  {existe(MOTIVO) && <p class="nota" set:html={t(lang, MOTIVO)} />}
-                </div>
-              )}
             </li>
           ))}
         </ol>
         <p class="nota tiempos" set:html={t(lang, 'explorador.empezar.tiempos')} />
         <p class="acciones">
-          <a class="boton" href={ENLACES.coleccion} rel="noopener external" aria-describedby="aviso-formulario">
+          <a class="boton" href={ENLACES.coleccion} rel="noopener external">
             <Fragment set:html={aDataverse} /><span class="sr-only">. {plano(lang, 'comun.enlace.dataverse')}</span>
           </a>
           <a class="boton secundario" href={url(lang, PAGINAS.paises)} set:html={aPaises} />

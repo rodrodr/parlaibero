@@ -18,7 +18,7 @@
  * Inicio la figura va con la leyenda breve, y la frase del tono la escribe `inicio/Cobertura.astro` (`tono` la añade
  * aquí si algún día la figura va sola).
  *
- * EL DOI DE LA TABLA. Todo enlace a Harvard Dataverse lleva ENCIMA el aviso del formulario. En la página de Países
+ * EL DOI DE LA TABLA. (Hasta el 2026-10-03, todo enlace a Harvard Dataverse llevaba encima el aviso del formulario.) En la página de Países
  * (`completa`) la tabla lo trae consigo; en Inicio el DOI va como texto, sin enlace: la fila ya lleva a la ficha,
  * que tiene su aviso y su botón, y así Inicio no gana dieciséis salidas a Dataverse sin avisar.
  */
@@ -26,7 +26,7 @@ import Pestanas from './Pestanas.astro';
 import anualJson from '../data/anual.json';
 import ausentesJson from '../data/ausentes.json';
 import cifrasJson from '../data/cifras.json';
-import { t, plano, rotulo, existe } from '../lib/i18n';
+import { t, plano, rotulo } from '../lib/i18n';
 import { fmt, resuelve, PAISES, type Contexto } from '../lib/cifras';
 import { url, recurso, PAGINAS } from '../lib/rutas';
 import { ENLACES } from '../config/enlaces';
@@ -47,8 +47,6 @@ interface Props {
 }
 const enIndiceDePaises = new RegExp(`/${PAGINAS.paises}/?$`).test(Astro.url.pathname);
 const { lang, id = FIGURAS.cobertura.ancla, completa = enIndiceDePaises, tono = false, ausentes = true } = Astro.props;
-// El motivo del formulario es un texto pendiente del investigador: mientras lo sea, se pinta como pendiente.
-const MOTIVO = 'comun.fija.formulario.motivo';
 
 // ── datos → geometría ─────────────────────────────────────────────────────────────────────
 const CIFRAS = cifrasJson as unknown as Record<string, { v: number }>;
@@ -228,8 +226,6 @@ const ids = { titulo: `${id}-titulo`, largo: `${id}-largo`, teclado: `${id}-tecl
     <div slot="tabla">
       {completa && (
         <div class="rj-aviso">
-          <p set:html={t(lang, 'comun.fija.formulario')} />
-          {existe(MOTIVO) && <p class="nota" set:html={t(lang, MOTIVO)} />}
           <p class="nota" set:html={t(lang, 'comun.enlace.dataverse')} />
         </div>
       )}
@@ -410,7 +406,7 @@ const ids = { titulo: `${id}-titulo`, largo: `${id}-largo`, teclado: `${id}-tecl
   .rj-descarga { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.25rem; margin: clamp(1.5rem, 3.5vw, 2.5rem) 0 0; max-width: none; }
 
   /* ── tabla ───────────────────────────────────────────────────────────────────────────── */
-  /* El aviso del formulario, encima de los dieciséis DOI: mismo filete que en el resto del sitio. */
+  /* La nota de Dataverse, encima de los dieciséis DOI: mismo filete que en el resto del sitio. */
   .rj-aviso { border-left: 3px solid var(--ink); padding: .15rem 0 .15rem 1.1rem; margin-bottom: 1.5rem; max-width: 46rem; }
   .rj-aviso p { margin: 0; max-width: none; }
   .rj-aviso p + p { margin-top: .4em; }

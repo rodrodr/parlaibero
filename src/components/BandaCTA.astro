@@ -1,8 +1,8 @@
 ---
 /**
  * Banda fija «Descargar los datos · Abrir el explorador» (copy §5, «Banda fija»).
- *  · Los DOS avisos van siempre a la vista, pegados a su botón: el formulario de Dataverse queda anunciado
- *    ANTES de cualquier clic, y nunca en una nota emergente.
+ *  · El aviso del explorador va siempre a la vista, pegado a su botón. El del formulario de Dataverse se retiró el
+ *    2026-10-03: el guestbook está desactivado y la descarga no pide datos.
  *  · [Descargar los datos] lleva a las tres salidas de «Usar los datos», no directamente a Dataverse.
  *  · [Abrir el explorador] abre en otra pestaña, y lo dice (texto para lectores de pantalla).
  *  · Va FIJA y no pegajosa para que funcione la ponga donde la ponga quien la use; a cambio reserva su hueco
@@ -10,25 +10,18 @@
  *  · En EN y PT no repite `comun.idioma.aviso.*`: la frase fija del explorador ya dice que está solo en español,
  *    y una banda fija no admite dos frases para lo mismo. El aviso completo va en el cuerpo de cada página.
  */
-import { t, rotulo, existe } from '../lib/i18n';
+import { t, rotulo } from '../lib/i18n';
 import { url, PAGINAS } from '../lib/rutas';
 import { ENLACES } from '../config/enlaces';
 import type { Lang } from '../lib/idiomas';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-// El motivo del formulario es un dato pendiente del investigador (anexo C, duda 5). Mientras lo sea se pinta
-// como «pendiente», para que la vista previa enseñe lo que falta; si la clave se retira, no se pinta nada.
-const MOTIVO = 'comun.fija.formulario.motivo';
 ---
 <div class="banda-cta no-imprimir">
   <div class="contenedor banda-fila">
     <div class="banda-accion">
-      <a class="boton" href={url(lang, `${PAGINAS.usar}#empezar`)} aria-describedby="banda-aviso-formulario" set:html={rotulo(lang, 'comun.nav.cta.descargar')} />
-      <p class="banda-aviso" id="banda-aviso-formulario">
-        <span set:html={t(lang, 'comun.fija.formulario')} />
-        {existe(MOTIVO) && <span set:html={' ' + t(lang, MOTIVO)} />}
-      </p>
+      <a class="boton" href={url(lang, `${PAGINAS.usar}#empezar`)} set:html={rotulo(lang, 'comun.nav.cta.descargar')} />
     </div>
     <div class="banda-accion">
       <a class="boton secundario" href={ENLACES.explorador} target="_blank" rel="noopener external" aria-describedby="banda-aviso-explorador" set:html={rotulo(lang, 'comun.nav.cta.explorador')} />

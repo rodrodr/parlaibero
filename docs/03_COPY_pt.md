@@ -248,9 +248,9 @@ Navegação principal
 <!-- comun.fija.local -->
 Abre no seu navegador; nada sai do seu computador.
 
-> [es] El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+> [es] El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 <!-- comun.fija.explorador -->
-O explorador abre um país por vez, hoje está apenas em espanhol e pede um navegador recente.
+O explorador abre um país por vez, está em espanhol, português e inglês e pede um navegador recente.
 
 > [es] Edición derivada para investigación: ante cualquier discrepancia, vale el Diario de su cámara.
 <!-- comun.fija.diario -->
@@ -436,17 +436,17 @@ Mudar de idioma
 <!-- comun.idioma.raiz.titulo -->
 Elija idioma · Choose a language · Escolha o idioma
 
-> [es] La interfaz del explorador está hoy solo en español. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
+> [es] La interfaz del explorador está en español, portugués e inglés. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
 <!-- comun.idioma.aviso.es_fuente -->
-A interface do explorador está hoje apenas em espanhol. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
+A interface do explorador está em espanhol, português e inglês. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
 
-> [es] The explorer's interface is in Spanish only today. Search runs on each chamber's original text, in Spanish or Portuguese.
+> [es] The explorer's interface is in Spanish, Portuguese and English. Search runs on each chamber's original text, in Spanish or Portuguese.
 <!-- comun.idioma.aviso.en -->
-The explorer's interface is in Spanish only today. Search runs on each chamber's original text, in Spanish or Portuguese.
+The explorer's interface is in Spanish, Portuguese and English. Search runs on each chamber's original text, in Spanish or Portuguese.
 
-> [es] A interface do explorador está hoje apenas em espanhol. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
+> [es] A interface do explorador está em espanhol, português e inglês. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
 <!-- comun.idioma.aviso.pt -->
-A interface do explorador está hoje apenas em espanhol. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
+A interface do explorador está em espanhol, português e inglês. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
 
 > [es] Esta página no está.
 <!-- comun.404.titulo -->
@@ -1503,9 +1503,9 @@ O caminho, passo a passo
 <!-- usar.camino.p4 -->
 **Abra-o no explorador.** Clique em “Elegir archivo…” (Escolher arquivo…) e selecione-o. Abre no seu navegador; nada sai do seu computador.
 
-> [es] Pide un navegador reciente: {{NUEVO:explorador.navegadores}}. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. Hoy el explorador está solo en español y abre un país cada vez.
+> [es] Pide un navegador reciente: {{NUEVO:explorador.navegadores}}. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. El explorador está en español, portugués e inglés y abre un país cada vez.
 <!-- usar.camino.requisitos -->
-Pede um navegador recente: {{NUEVO:explorador.navegadores}}. Ao escolher o arquivo, o explorador diz quanta memória é necessária. Com um computador modesto, feche outras abas ou experimente antes com El Salvador. Hoje o explorador está apenas em espanhol e abre um país por vez.
+Pede um navegador recente: {{NUEVO:explorador.navegadores}}. Ao escolher o arquivo, o explorador diz quanta memória é necessária. Com um computador modesto, feche outras abas ou experimente antes com El Salvador. O explorador está em espanhol, português e inglês e abre um país por vez.
 
 > [es] En nuestras pruebas, hechas fuera del navegador con el mismo motor, El Salvador quedó listo en {{NUEVO:explorador.construccion.sv}}. Brasil, el mayor de los medidos, en {{NUEVO:explorador.construccion.br}}. En su equipo puede tardar más.
 <!-- usar.camino.tiempos -->

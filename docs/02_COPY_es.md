@@ -225,7 +225,7 @@ Ninguna clave nueva exige medir nada en `diaries`: todas se proyectan de archivo
 Se abre en su navegador; nada sale de su equipo.
 
 <!-- comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- comun.fija.diario -->
 Edición derivada para investigación: ante cualquier discrepancia, vale el Diario de su cámara.
@@ -353,11 +353,11 @@ El explorador tampoco recibe su archivo: no sale de su equipo.
 <!-- comun.idioma.raiz.titulo --> Elija idioma · Choose a language · Escolha o idioma
 
 <!-- comun.idioma.aviso.es_fuente -->
-La interfaz del explorador está hoy solo en español. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
+La interfaz del explorador está en español, portugués e inglés. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
 <!-- comun.idioma.aviso.en -->
-The explorer's interface is in Spanish only today. Search runs on each chamber's original text, in Spanish or Portuguese.
+The explorer's interface is in Spanish, Portuguese and English. Search runs on each chamber's original text, in Spanish or Portuguese.
 <!-- comun.idioma.aviso.pt -->
-A interface do explorador está hoje apenas em espanhol. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
+A interface do explorador está em espanhol, português e inglês. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
 
 > [nota de diseño] El aviso se pinta en EN y PT junto a cada [Abrir el explorador] y, en la raíz, bajo el selector. En ES no se pinta. Los dos textos pasan por los revisores nativos en la Puerta 3.
 
@@ -816,7 +816,7 @@ Aquí las variables hay que construirlas.
 Se abre en su navegador; nada sale de su equipo.
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- ↺ comun.fija.identificadores -->
 Los identificadores son estables dentro de una edición, no entre ediciones.
@@ -951,7 +951,7 @@ En este archivo, solo el {{NUEVO:pais.<iso>.disp.session_number}} de las filas l
 <!-- ↺ comun.fija.local -->
 Se abre en su navegador; nada sale de su equipo.
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- ficha.que_es.titulo -->
 Qué es
@@ -1104,7 +1104,7 @@ Qué es una fila, quién habla, cuánto falla la variable de sexo y qué no afir
 <!-- ↺ comun.nav.cta.descargar --> [Descargar los datos]
 <!-- ↺ comun.nav.cta.explorador --> [Abrir el explorador]
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 > [nota de diseño] [Descargar los datos] lleva a las tres salidas de `/[lang]/usar/`, no directamente a Dataverse. [Abrir el explorador] abre `rodrodr.github.io/parlaibero-explorer/` en otra pestaña.
 
@@ -1471,7 +1471,7 @@ El camino, paso a paso
 **Ábralo en el explorador.** Pulse «Elegir archivo…» y selecciónelo. Se abre en su navegador; nada sale de su equipo.
 
 <!-- usar.camino.requisitos -->
-Pide un navegador reciente: {{NUEVO:explorador.navegadores}}. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. Hoy el explorador está solo en español y abre un país cada vez.
+Pide un navegador reciente: {{NUEVO:explorador.navegadores}}. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. El explorador está en español, portugués e inglés y abre un país cada vez.
 
 <!-- usar.camino.tiempos -->
 En nuestras pruebas, hechas fuera del navegador con el mismo motor, El Salvador quedó listo en {{NUEVO:explorador.construccion.sv}}. Brasil, el mayor de los medidos, en {{NUEVO:explorador.construccion.br}}. En su equipo puede tardar más.
@@ -1657,7 +1657,7 @@ Elija su cámara. De los {{paquete.ficheros}} archivos necesita uno: el que term
 No lo abra con doble clic. Vaya al explorador, pulse «Elegir archivo…» y selecciónelo. Al elegirlo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, pruebe antes con El Salvador ({{pais.sv.csv}}). [Abrir el explorador]
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- instituciones.parlamento.paso3 -->
 Busque una palabra o una frase; filtre por fecha, partido, legislatura y diputado; exporte el resultado con su cita.
@@ -1884,7 +1884,7 @@ Lo que pide, y lo que no hace
 Pide un ordenador, no un teléfono, y un navegador reciente: {{NUEVO:explorador.navegadores}}.
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- explorador.limites.no_hace -->
 No compara países en una misma pantalla. No clasifica por una lista de temas fijada de antemano ni mide el tono: cuenta palabras, no intenciones. Y busca la palabra tal como la escribe: para sus variantes, únalas.

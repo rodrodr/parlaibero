@@ -19,7 +19,7 @@ const { lang, p } = Astro.props;
       <Fragment set:html={rotulo(lang, 'ficha.descarga.explorador')} /><span aria-hidden="true">↗</span><span class="sr-only">. {plano(lang, 'comun.enlace.explorador')}</span>
     </a>
   </p>
-  {/* En EN y PT, junto a cada «Abrir el explorador»: su interfaz está solo en español. En ES no se pinta. */}
+  {/* En EN y PT, junto a cada «Abrir el explorador»: su interfaz está en tres lenguas y la búsqueda va sobre el texto original. En ES no se pinta. */}
   {lang !== 'es' && <p class="nota" set:html={t(lang, `comun.idioma.aviso.${lang}`)} />}
 </div>
 

@@ -67,7 +67,7 @@ const salidas: Salida[] = familia === 'inicio'
       return { titulo: t(lang, `usar.empezar.s${i + 1}.titulo`), texto, botones: botones.replace(/<a /g, '<a class="boton secundario" ') };
     });
 
-// En EN y PT, junto a la salida que abre el explorador: su interfaz está hoy solo en español (copy §1.6).
+// En EN y PT, junto a la salida que abre el explorador: su interfaz está en tres lenguas y la búsqueda va sobre el texto original (copy §1.6).
 const avisoIdioma = lang !== 'es' && existe(`comun.idioma.aviso.${lang}`) ? t(lang, `comun.idioma.aviso.${lang}`) : '';
 ---
 <div class="salidas" data-familia={familia}>

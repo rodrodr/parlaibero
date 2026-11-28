@@ -8,10 +8,10 @@ import { defineConfig, devices } from '@playwright/test';
  * reutilizaría y las pruebas medirían otra cosa (JS de Vite, sin minificar, sin las imágenes optimizadas).
  *
  * `baseURL` incluye la base del despliegue y acaba en barra, así que las pruebas navegan con rutas
- * relativas —`es/`, `pt/paises/`— y ninguna lleva `/parlaibero` escrito a mano.
+ * relativas —`es/`, `pt/paises/`— y ninguna lleva la base escrita a mano.
  */
 const PUERTO = Number(process.env.PUERTO_PRUEBAS ?? 4322);
-const BASE = (process.env.BASE_PATH ?? '/parlaibero').replace(/\/$/, '');
+const BASE = (process.env.BASE_PATH || '/').replace(/\/$/, '');
 const RAIZ = `http://localhost:${PUERTO}${BASE}/`;
 
 export default defineConfig({

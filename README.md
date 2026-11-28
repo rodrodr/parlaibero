@@ -7,7 +7,7 @@ España y Portugal, turno por turno, con un conjunto de datos y un DOI por país
 
 El sitio **no mide nada**. Proyecta cifras que ya están medidas en el proyecto `diaries` y las pinta con su
 procedencia. Es estático (Astro, TypeScript estricto, sin framework de cliente), trilingüe (`/es/`, `/en/`, `/pt/`)
-y se publica en GitHub Pages bajo la base `/parlaibero`.
+y se publica en GitHub Pages con el dominio propio [parlaibero.es](https://parlaibero.es/), en la raíz.
 
 ## Tres reglas que explican casi todo el código
 
@@ -72,7 +72,7 @@ marcado, y la puerta solo avisa; con `--strict` falla.
 
 ```bash
 npm install
-npm run dev                  # http://localhost:4321/parlaibero/
+npm run dev                  # http://localhost:4321/
 ```
 
 En la vista previa, lo que falta **se ve**: un dato pendiente del investigador sale como una etiqueta amarilla

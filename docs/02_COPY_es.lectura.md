@@ -188,11 +188,8 @@ Ninguna clave nueva exige medir nada en `diaries`: todas se proyectan de archivo
 <!-- glosario.explorador -->
 **Explorador.** La página que abre en su navegador el archivo de un país para buscar, filtrar y exportar. Abre un país cada vez.
 
-<!-- glosario.formulario -->
-**Formulario de descarga.** Lo que Harvard Dataverse pide antes de descargar: nombre, correo, institución, cargo y uso previsto.
-
 <!-- glosario.datos_figura -->
-**Datos de la figura.** El CSV, el Excel y el LÉAME de una figura. Son agregados y se descargan sin formulario.
+**Datos de la figura.** El CSV, el Excel y el LÉAME de una figura. Son agregados.
 
 <!-- glosario.sin_dueno -->
 **Pregunta sin dueño.** Lo que la base no trae anotado y alguien tendría que construir: tema, tono, posición, voto.
@@ -230,15 +227,7 @@ Ninguna clave nueva exige medir nada en `diaries`: todas se proyectan de archivo
 Se abre en su navegador; nada sale de su equipo.
 
 <!-- comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
-
-<!-- comun.fija.formulario -->
-Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
-
-<!-- comun.fija.formulario.motivo -->
-Nos gustaría conocer a quienes usan los datos, saber para qué les sirven y poder seguir en contacto.
-
-> [nota de diseño] El aviso va SIEMPRE encima del botón que lleva a Dataverse, nunca en una nota emergente. Si la clave del motivo está vacía, no se pinta nada.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- comun.fija.diario -->
 Edición derivada para investigación: ante cualquier discrepancia, vale el Diario de su cámara.
@@ -265,7 +254,7 @@ El tono dice cuánto material hay, no cuánto se debate.
 Que estén no valida su contenido.
 
 <!-- comun.fija.sin_formulario -->
-Sin formulario: son datos agregados.
+Son datos agregados.
 
 <!-- comun.ausentes.entrada -->
 Faltan cinco países. Conviene decir por qué.
@@ -283,7 +272,9 @@ Venezuela, Cuba y Nicaragua no publican las actas de sus debates. Bolivia las pu
 
 <!-- comun.fig.pestanas --> [Gráfico] [Tabla] [Datos]
 <!-- comun.fig.datos --> [Descargar los datos de la figura]
-<!-- comun.fig.datos.nota --> CSV y Excel, con su LÉAME. Sin formulario: son datos agregados.
+<!-- comun.fig.datos.nota -->
+CSV y Excel, con su LÉAME. Son datos agregados.
+
 <!-- comun.fig.imagen --> [Descargar la imagen]
 <!-- comun.fig.voz.hover --> ⟦pct⟧ · ⟦n⟧ de ⟦den⟧ palabras
 <!-- comun.fig.rejilla.hover --> ⟦pais⟧ · ⟦año⟧ · ⟦ses⟧ sesiones · ⟦hab⟧ turnos de habla
@@ -350,7 +341,7 @@ Página, edición ⟦edicion_pagina⟧ · Datos, edición del 7 de septiembre de
 Este sitio no usa cookies ni analítica.
 
 <!-- comun.privacidad.ampliada -->
-El explorador tampoco recibe su archivo: no sale de su equipo. La descarga en Harvard Dataverse sí pide sus datos, y se lo avisamos antes del clic.
+El explorador tampoco recibe su archivo: no sale de su equipo.
 
 > [nota de diseño] Solo es cierto si las fuentes se alojan en el propio sitio y no hay ningún recurso de terceros. El build debe comprobarlo.
 
@@ -364,11 +355,11 @@ El explorador tampoco recibe su archivo: no sale de su equipo. La descarga en Ha
 <!-- comun.idioma.raiz.titulo --> Elija idioma · Choose a language · Escolha o idioma
 
 <!-- comun.idioma.aviso.es_fuente -->
-La interfaz del explorador está hoy solo en español. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
+La interfaz del explorador está en español, portugués e inglés. La búsqueda trabaja sobre el texto original de cada cámara, en español o en portugués.
 <!-- comun.idioma.aviso.en -->
-The explorer's interface is in Spanish only today. Search runs on each chamber's original text, in Spanish or Portuguese.
+The explorer's interface is in Spanish, Portuguese and English. Search runs on each chamber's original text, in Spanish or Portuguese.
 <!-- comun.idioma.aviso.pt -->
-A interface do explorador está hoje apenas em espanhol. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
+A interface do explorador está em espanhol, português e inglês. A busca funciona sobre o texto original de cada câmara, em espanhol ou em português.
 
 > [nota de diseño] El aviso se pinta en EN y PT junto a cada [Abrir el explorador] y, en la raíz, bajo el selector. En ES no se pinta. Los dos textos pasan por los revisores nativos en la Puerta 3.
 
@@ -671,7 +662,7 @@ Mide voz, no presencia. El sexo lo asignamos nosotros, con más error en mujeres
 <!-- ↺ comun.fig.datos --> [Descargar los datos de la figura]
 <!-- inicio.apertura.figura.medidas --> [Ver turnos y oradoras]
 
-> [nota de diseño] Los datos, en CSV y XLSX con su LÉAME, se descargan sin formulario. «Ver turnos y oradoras» abre las otras dos medidas sobre la misma figura. La exactitud por sexo y los padrones auditados van en Metodología, con su denominador.
+> [nota de diseño] Los datos, en CSV y XLSX con su LÉAME, se descargan directamente. «Ver turnos y oradoras» abre las otras dos medidas sobre la misma figura. La exactitud por sexo y los padrones auditados van en Metodología, con su denominador.
 
 <!-- inicio.tesis -->
 Comparar democracias iberoamericanas por lo que se dijo en sus cámaras costaba una carrera académica por país. Ese coste ya está pagado.
@@ -810,11 +801,8 @@ Tres años de trabajo. Una descarga.
 <!-- inicio.empezar.entrada -->
 Aquí las variables hay que construirlas.
 
-<!-- ↺ comun.fija.formulario -->
-Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
-
 <!-- inicio.empezar.salida1 -->
-**Sin programar.** [Los datos de cada figura], sin formulario. O [El Salvador] en [el explorador]: 98 MB, de 2018 a 2025, con formulario.
+**Sin programar.** [Los datos de cada figura]. O [El Salvador] en [el explorador]: 98 MB, de 2018 a 2025.
 
 <!-- inicio.empezar.salida2 -->
 **Con R o Python básico.** [Un país], de 98 MB a 1,5 GB: filtros, conteos, series.
@@ -824,13 +812,13 @@ Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, c
 
 > [nota de diseño] Decidido por el investigador el 2026-09-21: las tres salidas se titulan por lo que la persona sabe hacer, como su escena 21; el tamaño del archivo va dentro de cada una.
 >
-> El aviso del formulario va ENCIMA de los tres enlaces. El título repite a propósito el remate de la tesis, como en el arco aprobado.
+> El título repite a propósito el remate de la tesis, como en el arco aprobado.
 
 <!-- ↺ comun.fija.local -->
 Se abre en su navegador; nada sale de su equipo.
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- ↺ comun.fija.identificadores -->
 Los identificadores son estables dentro de una edición, no entre ediciones.
@@ -910,7 +898,7 @@ Un solo criterio: que exista registro del debate plenario en forma de discursos.
 <!-- paises.descarga.boton -->
 [Descargar los datos de la figura]
 <!-- ↺ comun.fija.sin_formulario -->
-Sin formulario: son datos agregados.
+Son datos agregados.
 
 <!-- paises.aviso.titulo -->
 Antes de comparar países
@@ -965,7 +953,7 @@ En este archivo, solo el ⟦pais.<iso>.disp.session_number⟧ de las filas lleva
 <!-- ↺ comun.fija.local -->
 Se abre en su navegador; nada sale de su equipo.
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- ficha.que_es.titulo -->
 Qué es
@@ -984,7 +972,7 @@ De dónde sale
 ⟦pais.<iso>.fuente⟧
 Cómo se transformó, paso a paso, lo cuenta el informe del proceso que acompaña al conjunto. [Leer el informe en Dataverse]
 
-> [nota de diseño] Directiva del 2026-09-21: la ficha NO reproduce los textos depositados (nombran a personas como evidencia). Los ENLAZA en la página del conjunto en Dataverse, con el aviso del formulario encima.
+> [nota de diseño] Directiva del 2026-09-21: la ficha NO reproduce los textos depositados (nombran a personas como evidencia). Los ENLAZA en la página del conjunto en Dataverse.
 >
 > Como `limitations`, trae cifras dentro del texto depositado, así que `audit-cifras` necesita la misma exención.
 
@@ -1024,7 +1012,7 @@ Antes de usarlo
 <!-- ficha.antes.intro -->
 Este corpus declara ⟦pais.<iso>.n_limitaciones⟧ limitaciones, medidas una a una. Están en el documento «Limitaciones conocidas» del conjunto, en inglés, español y portugués. [Leer las limitaciones en Dataverse]
 
-> [nota de diseño] Directiva del 2026-09-21: la ficha NO reproduce los textos depositados (nombran a personas como evidencia). Los ENLAZA en la página del conjunto en Dataverse, con el aviso del formulario encima.
+> [nota de diseño] Directiva del 2026-09-21: la ficha NO reproduce los textos depositados (nombran a personas como evidencia). Los ENLAZA en la página del conjunto en Dataverse.
 
 <!-- ficha.paquete.titulo -->
 El conjunto de datos
@@ -1035,8 +1023,6 @@ Las intervenciones pesan ⟦pais.<iso>.csv⟧. No las abra en una hoja de cálcu
 
 > [nota de diseño] Se suprime «el explorador pide esa misma memoria libre», que se deducía de una medida en Node sobre tres países. Lo que queda está comprobado en el código del explorador: al elegir el archivo muestra «Memoria necesaria: unos…».
 
-<!-- ↺ comun.fija.formulario -->
-Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
 <!-- ficha.descarga.boton --> [Descargar en Dataverse]
 <!-- ficha.descarga.explorador --> [Abrir el explorador]
 
@@ -1092,7 +1078,7 @@ Cómo citar
 
 ## 5. Metodología (`/[lang]/metodologia/`)
 
-> [nota de diseño] Índice lateral pegajoso. Banda fija con los dos botones y sus dos avisos siempre visibles, para que el formulario quede anunciado antes de cualquier clic.
+> [nota de diseño] Índice lateral pegajoso. Banda fija con los dos botones y sus dos avisos siempre visibles.
 >
 > Extensión: unas 1.800 palabras de texto para el lector. El recuento de decisiones no aparece en ningún lugar de la página.
 
@@ -1118,13 +1104,11 @@ Qué es una fila, quién habla, cuánto falla la variable de sexo y qué no afir
 ### Banda fija
 
 <!-- ↺ comun.nav.cta.descargar --> [Descargar los datos]
-<!-- ↺ comun.fija.formulario -->
-Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
 <!-- ↺ comun.nav.cta.explorador --> [Abrir el explorador]
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
-> [nota de diseño] [Descargar los datos] lleva a las tres salidas de `/[lang]/usar/`, no directamente a Dataverse. [Abrir el explorador] abre `rodrodr.github.io/parlaibero-explorer/` en otra pestaña.
+> [nota de diseño] [Descargar los datos] lleva a las tres salidas de `/[lang]/usar/`, no directamente a Dataverse. [Abrir el explorador] abre `explora.parlaibero.es` en otra pestaña.
 
 ### Cabecera
 
@@ -1289,7 +1273,7 @@ No todo fue en la misma dirección, y se dice: en Argentina, una corrección mov
 > [nota de diseño] La codificación gráfica de «padrón sin auditar» es la de la figura de apertura. No aparecen nombres de personas, aunque la monografía los traiga. Si no quiere publicar las dos cifras de Brasil, medidas sobre una edición de trabajo, p6 se elimina sin dañar el apartado.
 
 <!-- metodologia.5.pruebelo -->
-Pruébelo. Descargue los datos de la figura de apertura: palabras, turnos y oradoras, por cámara y década. Sin formulario. [Descargar los datos de la figura]
+Pruébelo. Descargue los datos de la figura de apertura: palabras, turnos y oradoras, por cámara y década. [Descargar los datos de la figura]
 
 ### 6
 
@@ -1389,6 +1373,9 @@ La reproducibilidad tiene una frontera, y está medida. Desde el texto etiquetad
 <!-- metodologia.9.p5 -->
 Lo anterior —reconocimiento óptico, extracción, limpieza, etiquetado— queda fuera de esa garantía. Las páginas reconocidas y las decisiones humanas de vinculación se guardan congeladas, como entrada. Quien cite la reproducibilidad de este corpus debe decir desde dónde.
 
+<!-- metodologia.9.codigo -->
+El método completo, con su código, está publicado para reproducirlo o ampliarlo. [Ver las herramientas]
+
 <!-- metodologia.9.pruebelo -->
 Pruébelo. Elija su país y copie su cita, con su edición y su DOI. [Ver los países]
 
@@ -1412,7 +1399,7 @@ Con cada país, en inglés, español y portugués: el LÉAME, el diccionario de 
 <!-- metodologia.10.pruebelo -->
 Pruébelo. Empiece por el diccionario de datos, aquí mismo, y siga con el archivo de El Salvador. [Leer el diccionario] · [Descargar los datos]
 
-> [nota de diseño] El diccionario y las limitaciones se leen en el sitio, generados desde `columnas[]` y `limitations`. No se enlazan a Dataverse, porque allí pasarían por el formulario. Los dos primeros botones no tienen hoy destino público (duda 5): sin URL, no se pintan.
+> [nota de diseño] El diccionario y las limitaciones se leen en el sitio, generados desde `columnas[]` y `limitations`. Los dos primeros botones no tienen hoy destino público (duda 5): sin URL, no se pintan.
 
 ---
 
@@ -1436,7 +1423,7 @@ No es una matriz de encuesta. Elija por lo que ya sabe hacer.
 Sin programar
 
 <!-- usar.empezar.s1.texto -->
-Abra El Salvador en el explorador. Busque en el texto completo; filtre por fecha, partido, legislatura o diputado; exporte con su cita. Es el país de prueba: 98 MB, y cubre solo de 2018 a 2025. O llévese los datos de una figura, en CSV y Excel, sin formulario.
+Abra El Salvador en el explorador. Busque en el texto completo; filtre por fecha, partido, legislatura o diputado; exporte con su cita. Es el país de prueba: 98 MB, y cubre solo de 2018 a 2025. O llévese los datos de una figura, en CSV y Excel.
 
 [Abrir el explorador] [Descargar los datos de la figura]
 
@@ -1456,6 +1443,14 @@ El corpus completo: dieciséis descargas, una por país, 12,3 GB en total. La ba
 
 [Ver los dieciséis DOI]
 
+<!-- usar.empezar.s4.titulo -->
+Con un asistente de IA
+
+<!-- usar.empezar.s4.texto -->
+Pregunte con sus palabras: el asistente busca, cuenta y le devuelve cifras, pasajes y gráficos. Avisa de los límites de cada corpus.
+
+[Ver las herramientas]
+
 <!-- usar.empezar.cierre -->
 Dos grupos con la misma base pueden llegar a resultados distintos sin que ninguno se haya equivocado. No es un defecto: es lo que ocurre cuando las decisiones de análisis son suyas.
 
@@ -1469,9 +1464,6 @@ El camino, paso a paso
 
 > [nota de diseño] Debajo va la lista de las 16 cámaras, cada una con su peso (`⟦pais.<iso>.csv⟧`) y su enlace al DOI.
 
-<!-- usar.camino.p2 -->
-**Antes del clic.** Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto. Los datos de las figuras no lo piden.
-
 <!-- usar.camino.p3 -->
 **Descargue un archivo, no los 17.** Para el explorador basta el que termina en `_interventions.csv`. No lo abra con doble clic ni en una hoja de cálculo: puede cortar filas y textos.
 
@@ -1481,7 +1473,7 @@ El camino, paso a paso
 **Ábralo en el explorador.** Pulse «Elegir archivo…» y selecciónelo. Se abre en su navegador; nada sale de su equipo.
 
 <!-- usar.camino.requisitos -->
-Pide un navegador reciente: Chrome/Edge 112+, Firefox 116+, Safari 17+. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. Hoy el explorador está solo en español y abre un país cada vez.
+Pide un navegador reciente: Chrome/Edge 112+, Firefox 116+, Safari 17+. Al elegir el archivo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, cierre otras pestañas o pruebe antes con El Salvador. El explorador está en español, portugués e inglés y abre un país cada vez.
 
 <!-- usar.camino.tiempos -->
 En nuestras pruebas, hechas fuera del navegador con el mismo motor, El Salvador quedó listo en 3,7 s. Brasil, el mayor de los medidos, en 82 s. En su equipo puede tardar más.
@@ -1659,7 +1651,7 @@ Si su Diario está en un PDF por sesión, responder cuesta una tarde. Aquí est�
 Tres pasos, sin programar
 
 <!-- instituciones.parlamento.paso1 -->
-Elija su cámara. Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto. De los 17 archivos necesita uno: el que termina en `_interventions.csv`.
+Elija su cámara. De los 17 archivos necesita uno: el que termina en `_interventions.csv`.
 
 > [nota de diseño] Bajo el paso 1 va la lista de las 16 cámaras, cada una enlazada a su DOI, con su peso a la vista como texto para el lector: «Pesa ⟦pais.<iso>.csv⟧». El botón es [Descargar en Dataverse], sin rodeo por «Usar los datos».
 
@@ -1667,7 +1659,7 @@ Elija su cámara. Antes de descargar, Harvard Dataverse le pedirá nombre, corre
 No lo abra con doble clic. Vaya al explorador, pulse «Elegir archivo…» y selecciónelo. Al elegirlo, el explorador le dice cuánta memoria necesita. Con un equipo modesto, pruebe antes con El Salvador (98 MB). [Abrir el explorador]
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- instituciones.parlamento.paso3 -->
 Busque una palabra o una frase; filtre por fecha, partido, legislatura y diputado; exporte el resultado con su cita.
@@ -1696,7 +1688,7 @@ El organismo internacional
 Lo que se lleva, sin descargar el corpus
 
 <!-- instituciones.organismo.sellleva -->
-Una tabla de indicadores por cámara y década, en CSV y Excel, sin formulario. Cada valor trae su n y su denominador, en palabras. Cada década dice cuántas cámaras hay: de tres en la primera a dieciséis en la última. El LÉAME dice qué mide cada columna. [Descargar la tabla] [Descargar la imagen]
+Una tabla de indicadores por cámara y década, en CSV y Excel. Cada valor trae su n y su denominador, en palabras. Cada década dice cuántas cámaras hay: de tres en la primera a dieciséis en la última. El LÉAME dice qué mide cada columna. [Descargar la tabla] [Descargar la imagen]
 
 <!-- instituciones.organismo.leer.titulo -->
 Cómo leerla
@@ -1729,6 +1721,9 @@ Licencia CC BY 4.0: reutilice datos, tablas y figuras citando la fuente.
 
 <!-- instituciones.cierre.estabilidad -->
 Cada país tiene su DOI en Harvard Dataverse. Una edición publicada no cambia: lo nuevo sale con otro número. Los identificadores son estables dentro de una edición, no entre ediciones.
+
+<!-- instituciones.cierre.construir -->
+¿Quiere el mismo formato para sus comisiones o para otra cámara? El método está publicado y es abierto. [Ver las herramientas]
 
 <!-- instituciones.cierre.contacto -->
 ¿No sabe por dónde empezar? [Escribirnos]
@@ -1869,9 +1864,6 @@ Cómo empezar
 <!-- explorador.empezar.paso1 -->
 **Descargue el archivo de un país.** Para probar, El Salvador: 98 MB. Los mayores llegan a 1,5 GB.
 
-<!-- ↺ comun.fija.formulario -->
-Antes de descargar, Harvard Dataverse le pedirá nombre, correo, institución, cargo y uso previsto.
-
 <!-- explorador.empezar.paso2 -->
 **Abra el explorador y arrastre el archivo.** No hace falta descomprimir ni convertir nada.
 
@@ -1883,7 +1875,7 @@ En nuestras pruebas, hechas fuera del navegador con el mismo motor, El Salvador 
 
 <!-- explorador.empezar.botones --> [Descargar en Dataverse] [Ver los países] [Abrir el explorador]
 
-> [nota de diseño] Tres pasos numerados, en fila en escritorio y en columna en móvil. El aviso del formulario va ENCIMA del botón que lleva a Dataverse, como en todo el sitio.
+> [nota de diseño] Tres pasos numerados, en fila en escritorio y en columna en móvil.
 
 ### 8.8 Lo que pide, y lo que no hace
 
@@ -1894,7 +1886,7 @@ Lo que pide, y lo que no hace
 Pide un ordenador, no un teléfono, y un navegador reciente: Chrome/Edge 112+, Firefox 116+, Safari 17+.
 
 <!-- ↺ comun.fija.explorador -->
-El explorador abre un país cada vez, hoy está solo en español y pide un navegador reciente.
+El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
 <!-- explorador.limites.no_hace -->
 No compara países en una misma pantalla. No clasifica por una lista de temas fijada de antemano ni mide el tono: cuenta palabras, no intenciones. Y busca la palabra tal como la escribe: para sus variantes, únalas.
@@ -1941,6 +1933,388 @@ El vocabulario que distingue a la biblioteca del resto del corpus.
 
 <!-- explorador.img.tendencia.pie -->
 La frecuencia de un término año a año, con los hitos del país numerados sobre el gráfico.
+
+---
+
+## 9. Herramientas (`/[lang]/herramientas/`)
+
+> [nota de diseño] Página nueva aprobada por el investigador el 2026-10-03 (Puerta 2). Detalle, ejemplos y valores provisionales de los marcadores: `docs/06_COPY_herramientas_es.md`. Sexta pestaña, a la derecha de «Explorador». Ejemplos en tarjetas, en dos grupos; la herramienta va en monoespaciada pequeña. Sin nombres de parlamentarios. La mención de la AEI y su comprobación se extienden a esta página.
+
+<!-- comun.nav.herramientas -->
+[Herramientas]
+
+<!-- herramientas.meta.titulo -->
+Herramientas · ParlaIbero
+
+<!-- herramientas.meta.descripcion -->
+Preguntar a los 16 corpus desde un asistente de IA, y el método con el que se construyeron, abierto para reproducirlo o ampliarlo.
+
+<!-- herramientas.titulo -->
+Herramientas
+
+<!-- herramientas.entradilla -->
+Dos herramientas abiertas. Una sirve para preguntar a los datos sin programar. La otra, para construir un corpus como este.
+
+<!-- herramientas.mcp.titulo -->
+Preguntar a los datos desde un asistente de IA
+
+<!-- herramientas.mcp.que -->
+Un asistente de IA, como Claude, puede consultar los 16 corpus por usted. Escriba la pregunta con sus palabras. El asistente busca, cuenta y le devuelve cifras, pasajes y gráficos.
+
+<!-- herramientas.mcp.como -->
+Lo hace con un conector abierto, `parlaibero-mcp`. MCP es el estándar con el que los asistentes usan herramientas externas. Funciona con Claude, ChatGPT en su aplicación de escritorio, Antigravity, OpenCode, Cursor y otros.
+
+<!-- herramientas.mcp.instalar.titulo -->
+Instalarlo
+
+<!-- herramientas.mcp.instalar -->
+Necesita `uv`, un instalador gratuito de Python. Después, en Claude Code, una línea:
+
+```bash
+claude mcp add parlaibero -s user -- uvx parlaibero-mcp
+```
+
+<!-- herramientas.mcp.instalar.otros -->
+Para otros programas, el LÉAME (`README.md`) del repositorio trae la configuración. [Ver el repositorio]
+
+<!-- herramientas.mcp.local -->
+Los datos se descargan de Harvard Dataverse a su equipo y se consultan allí. Sus preguntas no salen de su equipo hacia nosotros. Los 16 países ocupan unos 26,6 GB; El Salvador, 98 MB.
+
+<!-- herramientas.mcp.hace.titulo -->
+Lo que puede pedirle
+
+<!-- herramientas.mcp.hace -->
+- Cuántas veces se dice una palabra o una frase, año a año, en una cámara o en varias.
+- Cuándo aparece un término por primera vez en cada cámara, y quién lo dijo.
+- Qué palabras distinguen a dos grupos: diputadas y diputados, dos partidos, dos periodos.
+- Cuánto habla cada grupo frente a su peso en la cámara.
+- Los pasajes en su contexto, para leerlos.
+- La serie lista para R o Python, su gráfico y la cita de cada conjunto.
+
+<!-- herramientas.mcp.avisa.titulo -->
+Lo que le avisa
+
+<!-- herramientas.mcp.avisa -->
+El conector conoce los límites medidos de cada corpus y los dice. Avisa cuando un año tiene poca base, cuando quien preside domina una comparación y cuando documentos leídos en el pleno inflan un recuento.
+
+<!-- herramientas.mcp.noes -->
+Cuenta y busca; no interpreta. La lectura, y citar cada conjunto con su DOI y su edición, son de quien pregunta.
+
+<!-- herramientas.ejemplos.titulo -->
+Ejemplos
+
+<!-- herramientas.ejemplos.entrada -->
+Preguntas reales, escritas como las escribiría usted. Debajo, lo que hace el asistente y lo que devuelve.
+
+<!-- herramientas.ejemplos.uno.rotulo -->
+Una cámara
+
+<!-- herramientas.ej1.pregunta -->
+«¿Cuándo se habla de vacancia presidencial en el Congreso de Perú?»
+
+<!-- herramientas.ej1.hace -->
+Cuenta la palabra año a año, por millón de palabras dichas.
+
+<!-- herramientas.ej1.obtiene -->
+Una serie con picos en 2017, 2018, 2020 y 2022: los años de las mociones de vacancia. Con su gráfico, listo para un artículo.
+
+<!-- herramientas.ej1.herramienta -->
+`ngram_viewer`
+
+<!-- herramientas.ej2.pregunta -->
+«En la Cámara de Diputados de México, ¿quién habla de paridad?»
+
+<!-- herramientas.ej2.hace -->
+Cuenta la palabra por sexo desde 2014 y la divide por todo lo que dice cada grupo.
+
+<!-- herramientas.ej2.obtiene -->
+Las diputadas la dicen 74,8 veces por millón de palabras; los diputados, 22,2.
+
+<!-- herramientas.ej2.herramienta -->
+`term_frequency`
+
+<!-- herramientas.ej3.pregunta -->
+«¿Qué palabras distinguen a diputadas y diputados en el Congreso de los Diputados entre 2016 y 2023?»
+
+<!-- herramientas.ej3.hace -->
+Compara el vocabulario de los dos grupos. Avisa de que quien preside domina la comparación, y la repite sin la presidencia.
+
+<!-- herramientas.ej3.obtiene -->
+Con la presidencia, gana el vocabulario de las votaciones: votación, votos y pausa. Sin ella, entre las primeras: mujeres, violencia, personas y igualdad.
+
+<!-- herramientas.ej3.herramienta -->
+`distinctive_words`
+
+<!-- herramientas.ejemplos.varios.rotulo -->
+Varias cámaras
+
+<!-- herramientas.ej4.pregunta -->
+«¿Cuándo llega la palabra feminicidio, o femicidio, a cada parlamento?»
+
+<!-- herramientas.ej4.hace -->
+Busca las dos formas a la vez y fecha su primera aparición en cada cámara, con el turno que la contiene.
+
+<!-- herramientas.ej4.obtiene -->
+Llega a trece cámaras entre 2001 y 2018. Si se busca solo «feminicidio», Guatemala casi desaparece después de 2009: su ley dice «femicidio».
+
+<!-- herramientas.ej4.herramienta -->
+`term_counter` · `ngram_viewer`
+
+> [nota de diseño] Añadidas en la Puerta 4 (2026-10-03): la figura del ejemplo 4 necesita título, nota y cabeceras de tabla, y la copy aprobada no los traía. Aprobadas por el investigador el 2026-10-03 («ok, apruebo»).
+
+<!-- herramientas.ej4.fig.titulo -->
+Primera aparición de «feminicidio» o «femicidio» en el pleno de cada cámara
+
+<!-- herramientas.ej4.fig.nota -->
+Año del primer turno de palabra que contiene cualquiera de las dos formas, en la edición publicada de cada conjunto. Lo mide el conector.
+
+<!-- herramientas.ej4.fig.col.camara -->
+Cámara
+
+<!-- herramientas.ej4.fig.col.anio -->
+Primera aparición
+
+<!-- herramientas.ej5.pregunta -->
+«Compara cuánto se habla de cambio climático en los parlamentos de España, Portugal y América Latina.»
+
+<!-- herramientas.ej5.hace -->
+Suma las formas en español y en portugués, y dibuja una línea por cámara.
+
+<!-- herramientas.ej5.obtiene -->
+cinco cámaras tienen su máximo en 2019, el año de la cumbre del clima de Madrid.
+
+<!-- herramientas.ej5.herramienta -->
+`ngram_viewer`
+
+<!-- herramientas.ej6.pregunta -->
+«¿Se habla más de corrupción en Argentina o en España?»
+
+<!-- herramientas.ej6.hace -->
+Antes de comparar, revisa la base. Avisa de que en Argentina el 54 % de las palabras está en turnos de más de diez mil, casi siempre documentos leídos.
+
+<!-- herramientas.ej6.obtiene -->
+Sin esos turnos, la tasa de Argentina en 2010 pasa de 18,6 a 31,3 por millón; la de España no cambia. La comparación honesta es la segunda.
+
+<!-- herramientas.ej6.herramienta -->
+`coverage` · `ngram_viewer`
+
+<!-- herramientas.ejemplos.cierre -->
+Cada respuesta lleva la edición de los datos que usó. El asistente le puede escribir también una nota de métodos con todo lo que ha ejecutado.
+
+<!-- herramientas.skills.titulo -->
+Construir o reproducir un corpus
+
+<!-- herramientas.skills.que -->
+El método con el que se construyeron los 16 corpus está publicado. Son veintiuna skills —archivos de instrucciones que Claude Code sigue paso a paso— y el código que ejecutan.
+
+<!-- herramientas.skills.recorrido -->
+Llevan un Diario de sesiones desde el PDF escaneado o el HTML hasta las 16 columnas de ParlaIbero. Reconocimiento de texto, limpieza, oradores, vinculación con el padrón y documentación, con un registro de cada decisión.
+
+<!-- herramientas.skills.quien.titulo -->
+Para quién
+
+<!-- herramientas.skills.quien.investigacion -->
+**Para investigar.** Reproduzca el proceso de un país, revise una decisión de método o añada años, comisiones u otra cámara con el mismo formato.
+
+<!-- herramientas.skills.quien.parlamento -->
+**Para un parlamento o un organismo.** Convierta los Diarios de su cámara en una tabla consultable, turno por turno, sin depender de nosotros.
+
+<!-- herramientas.skills.ver -->
+[Ver el método, paso a paso]
+
+<!-- herramientas.skills.pide -->
+Pide Claude Code, Python y, para los PDF escaneados, Ollama, que reconoce el texto en su equipo. Las skills están escritas en español.
+
+```bash
+git clone https://github.com/rodrodr/parlaibero-tools.git
+cd parlaibero-tools
+bash install_skills.sh
+```
+
+<!-- herramientas.skills.noes -->
+Es el método tal como se aplicó, en su versión actual; no es una aplicación cerrada. La copia exacta del código que produjo cada edición publicada se conserva aparte.
+
+[Ver el repositorio]
+
+<!-- herramientas.licencia -->
+El código es abierto, con licencia MIT. Si lo usa en un trabajo, cite el software como indica su archivo `CITATION.cff` y cite además el conjunto de cada país con su DOI.
+
+---
+
+## 10. El método, paso a paso (`/[lang]/herramientas/skills/`)
+
+> [nota de diseño] Subpágina aprobada por el investigador el 2026-10-03 (`07_COPY_skills_es.md`, opción 3 de `05_NARRATIVA_herramientas.md`). El recorrido es la figura: cinco fases, cada paso con su número, su nombre de lectura y, pequeño y en monoespaciada, el comando (`/diaries-correct`), que sale del código y no del copy. Sin cifras dentro de la figura.
+
+<!-- skills.meta.titulo -->
+El método, paso a paso · ParlaIbero
+
+<!-- skills.meta.descripcion -->
+Cómo se convierte un Diario de sesiones en una tabla de turnos de palabra: los pasos, quién decide en cada uno y cómo se registra cada decisión.
+
+<!-- skills.titulo -->
+El método, paso a paso
+
+<!-- skills.entradilla -->
+Cómo se convierte un Diario de sesiones en una tabla, un turno de palabra por fila. Es el mismo método con el que se hicieron los 16 corpus, y cualquiera puede aplicarlo.
+
+<!-- skills.que.titulo -->
+Skills y código
+
+<!-- skills.que.definicion -->
+Una skill es un archivo de instrucciones que un asistente de IA sigue cuando la tarea lo pide: qué hacer, en qué orden, con qué herramientas y cuándo parar. Es la palabra con que Claude Code y otros asistentes llaman a estos archivos; por eso aquí no se traduce.
+
+<!-- skills.que.texto -->
+Son veintiuna skills de Claude Code. Cada una describe un paso: qué lee, qué hace, qué escribe y cuándo debe detenerse.
+
+<!-- skills.que.reparto -->
+El trabajo repetible lo hace código determinista: el mismo archivo da siempre el mismo resultado. El asistente solo interviene donde hace falta juicio, como un orador mal reconocido o un nombre que admite dos lecturas.
+
+<!-- skills.que.persona -->
+Y ninguna de esas decisiones es definitiva sin una persona. El método está hecho para que quien investiga vea lo que la máquina no ve.
+
+<!-- skills.recorrido.titulo -->
+De la fuente a la tabla
+
+<!-- skills.recorrido.entrada -->
+trece pasos, en este orden. Cada uno deja su resultado en una carpeta propia, de modo que se puede volver a cualquier punto sin rehacer lo anterior.
+
+<!-- skills.fase.preparar -->
+Preparar
+
+<!-- skills.paso.bootstrap -->
+**Configurar el país.** Lee unos pocos Diarios, deduce su formato —cómo se escriben las fechas, cómo se anuncia a un orador— y pregunta lo que no puede deducir.
+
+<!-- skills.fase.texto -->
+Del documento al texto
+
+<!-- skills.paso.ocr -->
+**Reconocer el texto.** Solo para los PDF escaneados. Un modelo que funciona en su equipo lee cada página; nada se envía fuera.
+
+<!-- skills.paso.extract -->
+**Extraer.** Reúne cada sesión en un texto fiel, con sus saltos de página. No corrige nada: es el punto al que siempre se puede volver.
+
+<!-- skills.paso.correct -->
+**Limpiar.** Quita cabeceras, pies y números de página, une las palabras partidas al final de línea y deja cada intervención en su párrafo.
+
+<!-- skills.fase.sesion -->
+De la sesión a los turnos
+
+<!-- skills.paso.meta -->
+**Fechar y describir la sesión.** Fecha, número, tipo, legislatura y quién preside, tramo a tramo, con los relevos.
+
+<!-- skills.paso.dedupe -->
+**Apartar duplicados.** Una misma sesión publicada dos veces se aparta, sin borrarla, antes de seguir.
+
+<!-- skills.paso.tag -->
+**Marcar los turnos.** Señala dónde empieza cada turno de palabra y quién lo toma. Es el paso más delicado, y el que tiene el umbral más exigente.
+
+<!-- skills.paso.matrix -->
+**Pasar a tabla.** Convierte el texto marcado en filas, un turno de palabra por fila, con su orden en la sesión.
+
+<!-- skills.fase.personas -->
+De los turnos a las personas
+
+<!-- skills.paso.deputies -->
+**Reunir el padrón.** La lista de quien tuvo escaño en cada legislatura, de la fuente oficial o del pase de lista.
+
+<!-- skills.paso.match -->
+**Vincular.** Une cada orador con su diputado o diputada. Lo dudoso pasa por revisión humana, y lo revisado se conserva.
+
+<!-- skills.paso.merge -->
+**Completar.** Añade a cada turno el partido, el distrito y el sexo de quien habla, según el mandato vigente aquel día.
+
+<!-- skills.fase.publicar -->
+Publicar
+
+<!-- skills.paso.standardize -->
+**Igualar.** Lleva la tabla de cada país a las mismas 16 columnas, con identificadores estables dentro de una edición.
+
+<!-- skills.paso.document -->
+**Documentar.** Escribe el LÉAME, el diccionario de datos, las limitaciones conocidas y los metadatos de cada país.
+
+<!-- skills.recorrido.orden -->
+El orden importa. Los duplicados se apartan antes de marcar los turnos: si no, la misma sesión contaría dos veces al aprender cómo anuncia cada cámara a sus oradores.
+
+<!-- skills.confianza.titulo -->
+Quién decide en cada paso
+
+<!-- skills.confianza.texto -->
+Cada paso puntúa la confianza en su propio resultado, y la puntuación decide qué pasa después.
+
+<!-- skills.confianza.auto -->
+**Sigue (AUTO).** La confianza es alta: el resultado se guarda y el proceso continúa.
+
+<!-- skills.confianza.flag -->
+**Se marca (FLAG).** El resultado vale, pero tiene dudas. El proceso continúa y el caso queda en una lista para revisarlo a mano.
+
+<!-- skills.confianza.halt -->
+**Se detiene (HALT).** La confianza no basta. Nada avanza hasta que una persona interviene.
+
+<!-- skills.confianza.umbrales -->
+Marcar los turnos y vincular a los oradores tienen umbrales más exigentes que el resto: un error ahí atribuye palabras a quien no las dijo.
+
+<!-- skills.control.titulo -->
+Para controlar el proceso
+
+<!-- skills.control.entrada -->
+Además de los pasos, ocho skills sirven en cualquier momento.
+
+<!-- skills.control.status -->
+**Estado.** Qué está hecho, qué espera revisión y qué se ha detenido, por país y por sesión.
+
+<!-- skills.control.review -->
+**Revisión.** Recorre uno a uno los casos marcados: aceptar, corregir, saltar.
+
+<!-- skills.control.feedback -->
+**Corrección.** Aplica un arreglo a una sesión, a un tramo de sesiones o a todo un paso, y marca lo que hay que rehacer.
+
+<!-- skills.control.decide -->
+**Decisión.** Registra una decisión de método con su evidencia medida. Sin evidencia no se guarda.
+
+<!-- skills.control.validate -->
+**Validación.** Toma una muestra al azar y la revisa, para medir los errores que el proceso no ve.
+
+<!-- skills.control.report -->
+**Informe.** Reúne en un documento lo hecho en un país, con sus decisiones y sus cifras.
+
+<!-- skills.control.teach -->
+**Guía.** Explica el método a quien empieza y le propone por dónde seguir.
+
+<!-- skills.control.refine -->
+**Mejora.** Corrige una skill a partir de lo que se observó al usarla, y deja escrito el cambio.
+
+<!-- skills.decisiones.titulo -->
+Cada decisión, con su prueba
+
+<!-- skills.decisiones.texto -->
+Toda decisión que alguien podría discutir después se escribe en el momento: qué se decidió, qué alternativas había y qué medida lo justifica.
+
+<!-- skills.decisiones.superadas -->
+Las decisiones superadas no se borran: se marcan y se enlazan desde la que las sustituye. De ese registro sale, generado, el documento de metodología del proyecto.
+
+<!-- skills.empezar.titulo -->
+Para empezar
+
+<!-- skills.empezar.texto -->
+Instale las skills, abra Claude Code en la carpeta de su proyecto y pida la guía. Le preguntará qué tiene y le dirá por dónde seguir.
+
+```bash
+git clone https://github.com/rodrodr/parlaibero-tools.git
+cd parlaibero-tools
+bash install_skills.sh
+```
+
+<!-- skills.empezar.guia -->
+Después, dentro de Claude Code: `/diaries-teach` para la guía, o `/diaries-bootstrap` para configurar un país.
+
+<!-- skills.empezar.pide -->
+Pide Claude Code, Python y, solo para los PDF escaneados, Ollama, que reconoce el texto en su equipo. Las skills están escritas en español.
+
+<!-- skills.empezar.doc -->
+La documentación técnica, con las fórmulas de confianza y las opciones de cada paso, está en el repositorio. [Ver el repositorio]
+
+<!-- skills.empezar.noes -->
+Es el método tal como se aplicó, en su versión actual. La copia exacta del código que produjo cada edición publicada se conserva aparte.
 
 ## Anexo A · Tests de rechazo (recuento real de esta versión)
 

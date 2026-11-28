@@ -35,7 +35,7 @@
 ## Contexto
 
 ParlaIbero está publicado: **16 datasets en Harvard Dataverse** (colección `parlaibero`, 272 ficheros, CC BY 4.0; 15
-en v2.0 y PE en v1.0, comprobado en vivo el 2026-09-21) y un **explorador** en `rodrodr.github.io/parlaibero-explorer/`.
+en v2.0 y PE en v1.0, comprobado en vivo el 2026-09-21) y un **explorador** en `explora.parlaibero.es` (antes `rodrodr.github.io/parlaibero-explorer/`, que redirige).
 Falta la puerta de entrada: quien llega a Dataverse ve dieciséis fichas técnicas, y quien llega al explorador ve un
 cuadro que le pide un CSV que todavía no tiene. Ningún sitio dice *qué es esto, por qué es nuevo y qué puedo hacer
 con ello*.
@@ -59,7 +59,7 @@ Dos hallazgos de la exploración gobiernan todo lo demás:
 | Alcance | Landing ahora, **ampliable**: Inicio + Países + Metodología + Usar los datos + Instituciones. Data stories y buscador tipo Ngram después, sin rehacer nada |
 | Idiomas | **ES + EN + pt-BR**, publicadas **a la vez**; el español se congela antes de traducir |
 | Identidad | **Data-journalism tipo The Pudding**: display sans 800 + serif de lectura + mono, un acento granate, categórica apta para daltonismo, micro-animación sutil, claro/oscuro |
-| Alojamiento | **GitHub Pages junto al explorador**: repositorio nuevo `rodrodr/parlaibero` → `https://rodrodr.github.io/parlaibero/` |
+| Alojamiento | **GitHub Pages junto al explorador**: repositorio nuevo `rodrodr/parlaibero` → `https://rodrodr.github.io/parlaibero/`; desde el 2026-11-28 se sirve en `https://www.parlaibero.es/`, con las mismas rutas |
 | Metodología | **Página media** (≈1.500-1.800 palabras) que **además conduce a descargar los datos y a abrir el explorador** |
 | Camino ligero | **Datos de las figuras** (sin guestbook) + **El Salvador como país de prueba**; muestra multipaís en Dataverse, en una edición posterior |
 | Instituciones | **Página propia breve** «Para parlamentos y organismos»; Inicio sigue siendo único para todos |

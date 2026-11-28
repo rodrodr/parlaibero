@@ -1106,7 +1106,7 @@ Qué es una fila, quién habla, cuánto falla la variable de sexo y qué no afir
 <!-- ↺ comun.fija.explorador -->
 El explorador abre un país cada vez, está en español, portugués e inglés y pide un navegador reciente.
 
-> [nota de diseño] [Descargar los datos] lleva a las tres salidas de `/[lang]/usar/`, no directamente a Dataverse. [Abrir el explorador] abre `rodrodr.github.io/parlaibero-explorer/` en otra pestaña.
+> [nota de diseño] [Descargar los datos] lleva a las tres salidas de `/[lang]/usar/`, no directamente a Dataverse. [Abrir el explorador] abre `explora.parlaibero.es` en otra pestaña.
 
 ### Cabecera
 

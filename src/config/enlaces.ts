@@ -1,7 +1,7 @@
 /** Todas las URL externas del sitio viven aquí, y solo aquí. `enlaces.yml` las comprueba cada semana. */
 export const ENLACES = {
   coleccion: 'https://dataverse.harvard.edu/dataverse/parlaibero',
-  explorador: 'https://rodrodr.github.io/parlaibero-explorer/',
+  explorador: 'https://explora.parlaibero.es/',
   repositorio: 'https://github.com/rodrodr/parlaibero',
   herramientas: 'https://github.com/rodrodr/parlaibero-tools',
   erratas: 'https://github.com/rodrodr/parlaibero/issues',

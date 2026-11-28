@@ -3,7 +3,7 @@
 La página que presenta **ParlaIbero**: lo que se dijo en el pleno de las cámaras bajas o únicas de América Latina,
 España y Portugal, turno por turno, con un conjunto de datos y un DOI por país en
 [Harvard Dataverse](https://dataverse.harvard.edu/dataverse/parlaibero) y un
-[explorador](https://rodrodr.github.io/parlaibero-explorer/) que funciona en el navegador.
+[explorador](https://explora.parlaibero.es/) que funciona en el navegador.
 
 El sitio **no mide nada**. Proyecta cifras que ya están medidas en el proyecto `diaries` y las pinta con su
 procedencia. Es estático (Astro, TypeScript estricto, sin framework de cliente), trilingüe (`/es/`, `/en/`, `/pt/`)

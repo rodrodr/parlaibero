@@ -101,6 +101,7 @@ npm test                               # Playwright contra `astro preview` (nece
 | `tests/aei.spec.ts` | la franja de la AEI, entera en el primer pantallazo, en cinco tamaños, tres lenguas y dos temas |
 | `tests/humo.spec.ts` | cada plantilla responde, tiene un solo `h1`, no da errores de consola y cabe en 360 px |
 | `tests/sinjs.spec.ts` | Inicio y Países sin JavaScript: la tabla de cobertura existe y se llega a ella |
+| `tests/apertura.spec.ts` | la portada rotativa: `/#voz` abre su figura en cualquier visita, y la figura que entra lleva su isla, una sola vez |
 
 Convenciones que la auditoría reconoce, por si alguien escribe un componente nuevo:
 

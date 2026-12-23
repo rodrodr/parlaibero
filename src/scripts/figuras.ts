@@ -130,7 +130,8 @@ function teclado(rejilla: HTMLElement): void {
 
 /** «Ver turnos y oradoras», escrito en la página: abre la segunda medida sobre la misma figura y lleva allí el foco. */
 function enlaceMedidas(): void {
-  document.querySelectorAll<HTMLAnchorElement>('a[data-voz-medidas]').forEach((enlace) => {
+  document.querySelectorAll<HTMLAnchorElement>('a[data-voz-medidas]:not([data-isla])').forEach((enlace) => {
+    enlace.setAttribute('data-isla', '');
     enlace.addEventListener('click', () => {
       const figura = document.querySelector<HTMLElement>('[data-figura="voz"]');
       const medidas = figura?.querySelectorAll<HTMLInputElement>('input[data-conmuta]');
@@ -146,15 +147,21 @@ function enlaceMedidas(): void {
   });
 }
 
+/** Se puede llamar cuantas veces haga falta: lo ya enganchado lleva `data-isla` y no se engancha dos veces. */
 function arranca(): void {
   document.querySelectorAll<HTMLElement>('[data-figura]:not([data-isla])').forEach((figura) => {
     figura.setAttribute('data-isla', '');
     ratones(figura);
     figura.querySelectorAll<HTMLElement>('[data-rejilla]').forEach(teclado);
   });
+  enlaceMedidas();
   if (!document.documentElement.hasAttribute('data-isla-figuras')) {
     document.documentElement.setAttribute('data-isla-figuras', '');
-    enlaceMedidas();
+    // La portada cambia de apertura (`inicio/AperturaRotativa.astro`): la figura que entra llega sin enganchar, y la que se
+    // va puede dejar su nota abierta, porque un nodo que se retira no avisa de que el puntero ha salido.
+    document.addEventListener('parlaibero:apertura', () => { oculta(); arranca(); });
+    // El `<script>` de una figura insertada a media lectura se ejecuta sin esperar al resto de la página: se repasa al final.
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arranca);
     // La nota que abre el puntero también se cierra con Escape, sin mover el puntero (WCAG 1.4.13); la del recorrido
     // por teclado ya lo hacía, pero solo con el foco dentro de la rejilla.
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') oculta(); });

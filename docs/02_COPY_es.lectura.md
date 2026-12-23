@@ -13,6 +13,10 @@
 > y la ficha ENLAZA las limitaciones y el informe del proceso depositados (`ficha.antes.intro`, `ficha.fuente.texto`) en vez de reproducirlos, porque nombran a parlamentarios.
 > Inicio pasa de 698 a unas 704 palabras: cuatro por encima del tope de 700, a cambio de no tocar ninguna otra frase aprobada.
 >
+> **Otro cambio por DECISIÓN DEL INVESTIGADOR (2026-12-23, «Sí, las cuatro»): la voz de las diputadas dice que incluye a quien preside y a los diputados que hacen de secretarios.**
+> Cambian `fig.voz.salvedad`, que daba a entender que las palabras estaban libres de ellos, e `instituciones.organismo.leer`, que no decía nada. Las dos cifras son nuevas
+> (`voz.mesa.min.pct` y `voz.mesa.max.pct`, anexo B). Los textos de Inicio que cuentan para el tope de palabras no cambian.
+>
 > **Cómo se hizo.** Cinco redactores, uno por plantilla; cuatro lectores independientes sobre el conjunto —un
 > verificador de marcadores, cifras y código; un escéptico con los criterios de rechazo del investigador; una lectora
 > institucional; una editora de estilo—; y un editor que fundió todo en una sola voz. Después, un control automático:
@@ -472,7 +476,7 @@ Las palabras de diputados y diputadas con sexo conocido, en esa cámara y esa d�
 Mide voz, no presencia: léala junto a la serie de escaños. No es un indicador oficial ni ordena países.
 El sexo lo asignamos nosotros, con más error en mujeres que en hombres. Acertamos en el 99,54 % de los hombres y en el 97,43 % de las mujeres, sobre 38.372 filas revisadas a mano en once padrones.
 En cinco cámaras —Argentina, Brasil, Chile, Ecuador y Perú— el padrón no está auditado, y una columna lo marca.
-Los turnos incluyen a quien preside; por eso la medida pública son las palabras.
+Los turnos y las palabras incluyen a quien preside y a los diputados que hacen de secretarios, que leen trámites. Según la cámara y la década, entre el 7 % y el 75 % de las palabras que cuenta esta figura son suyas. Por eso la cifra depende también de quién ocupa esos puestos.
 La serie se midió el 7 de septiembre de 2026 sobre nuestros archivos de trabajo, que solo en Ecuador difieren de lo depositado: dos sesiones y 150 filas posteriores al corte de la edición. Si recalcula la última década de Ecuador desde su descarga, puede no coincidir exactamente.
 
 **Huecos rellenos · rejilla de cobertura**
@@ -1694,7 +1698,7 @@ Una tabla de indicadores por cámara y década, en CSV y Excel. Cada valor trae 
 Cómo leerla
 
 <!-- instituciones.organismo.leer -->
-Mide voz, no presencia: léala junto a su serie de escaños. No es un indicador oficial ni ordena países. El sexo lo asignamos nosotros, con más error en mujeres que en hombres. La tabla marca las cinco cámaras cuya lista de diputados no se revisó a mano.
+Mide voz, no presencia: léala junto a su serie de escaños. No es un indicador oficial ni ordena países. Incluye a quien preside y a los diputados que hacen de secretarios, que leen trámites: según la cámara y la década, entre el 7 % y el 75 % de las palabras. El sexo lo asignamos nosotros, con más error en mujeres que en hombres. La tabla marca las cinco cámaras cuya lista de diputados no se revisó a mano.
 
 <!-- instituciones.organismo.citar.titulo -->
 Cómo citar una figura
@@ -2361,6 +2365,7 @@ Si quiere que el tope de 120 incluya los avisos de uso, no veo 26 palabras que q
 |---|---|---|---|
 | `pais.<iso>.palF.<década>.{pct,n,den}` · `.primera` · `.ultima` | voz femenina con n y den EN PALABRAS | `parlaibero.data.json → paises[].d*.pct_F_palabras.{v,n,den}` | proyectar; el catálogo imprime «n de N oradores» y hay que corregirlo |
 | `voz.n_sube` | cámaras cuya última década supera a la primera (hoy quince) | CALC sobre lo anterior | proyectar |
+| `voz.mesa.min.pct` · `voz.mesa.max.pct` | qué parte de las palabras que cuenta la figura de la voz es de quien preside y de los diputados que hacen de secretarios: la menor y la mayor de las 68 cifras por cámara y década | `diaries/diffusion/voz_sin_mesa/decadas.csv` (umbral 20, sin tope); la añade `diaries/scripts/incorporar_voz_sin_mesa.py` | medida el 2026-12-23 sobre la edición publicada |
 | `decada.n_corpus.<década>` | cámaras presentes por década | `decada.n_corpus[]` | proyectar; hoy es una lista sin subclaves |
 | subcampos `.n/.pct` de `novinc.*` · `.n/.pais` de `turno.mediana_*` · `.n` de `sexo.razon_error` | partir marcadores compuestos | mismos campos | proyectar |
 | `eventos.n_presentes` | sesiones reconocibles presentes (hoy seis) | CALC sobre `historicas.eventos[presente]` | proyectar |

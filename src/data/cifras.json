@@ -357,6 +357,26 @@
   "f": "cámaras cuya última década supera a la primera, en palabras",
   "d": "2026-09-07"
  },
+ "voz.mesa.min.pct": {
+  "v": 0.07122075278111833,
+  "t": "pct",
+  "clave": "CALC",
+  "f": "diaries/diffusion/voz_sin_mesa/decadas.csv → mínimo por cámara y década de 1 − websin_den / web_den, con umbral 20 y sin tope",
+  "d": "2026-12-23",
+  "dec": 0,
+  "n": 1454323,
+  "den": 20419933
+ },
+ "voz.mesa.max.pct": {
+  "v": 0.753879612920641,
+  "t": "pct",
+  "clave": "CALC",
+  "f": "diaries/diffusion/voz_sin_mesa/decadas.csv → máximo por cámara y década de 1 − websin_den / web_den, con umbral 20 y sin tope",
+  "d": "2026-12-23",
+  "dec": 0,
+  "n": 19002285,
+  "den": 25205994
+ },
  "eventos.n_presentes": {
   "v": 6,
   "t": "int",

@@ -81,6 +81,10 @@ Primera edición.
   (`data-autoria`).
 - Metodología: la fila real del apartado 1 (con las dos columnas del orador en blanco, a propósito) y los datos
   descargables de la vinculación por cámara (CSV y Excel).
+- **La voz de las diputadas dice a quién incluye** (decisión del investigador, 2026-12-23). La salvedad de la figura y su
+  LÉAME daban a entender que las palabras estaban libres de quien preside. Dicen ahora que turnos y palabras incluyen a quien
+  preside y a los diputados que hacen de secretarios, y qué parte son. La página para parlamentos lleva la misma nota, breve.
+  Las dos cifras nuevas (`voz.mesa.*`) las añade `diaries/scripts/incorporar_voz_sin_mesa.py`; ninguna de las que había cambia.
 
 Pendiente para publicar (detalle en el README, «Qué bloquea hoy la publicación»): los datos que solo puede dar el
 investigador (`PENDIENTES_DEL_INVESTIGADOR`), los textos que el copy aún no trae (`data-todo-copy`), lo que tiene que

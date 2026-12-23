@@ -47,6 +47,15 @@ node scripts/og.mjs     # las imágenes sociales llevan la rejilla: se rehacen c
 git diff src/data       # lo que ha cambiado, a la vista antes de publicarlo
 ```
 
+La voz de las diputadas sin la Mesa (quien preside y los diputados que hacen de secretarios) no sale de los canónicos, sino
+de la edición publicada, ya medida en `diaries/diffusion/voz_sin_mesa/decadas.csv`. La añade un guion aparte, que no toca nada
+más y se detiene si cambiaría algún valor ya publicado. Hace falta mientras el exportador se pare en sus puertas 2 y 3 (AR,
+EC, MX y UY, comprobado el 2026-12-23); el exportador lee el mismo CSV, así que después dará lo mismo:
+
+```bash
+python3 scripts/incorporar_voz_sin_mesa.py --sitio ../parlaibero_site
+```
+
 ## Cómo se actualizan los TEXTOS
 
 La fuente editable es el Markdown del copy; los diccionarios `src/i18n/*.json` son **generados**.

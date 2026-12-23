@@ -47,6 +47,8 @@ turno.mediana_min.pais,"{""es"": ""Uruguay"", ""en"": ""Uruguay"", ""pt"": ""Uru
 turno.mediana_max.n,92,int,C,parlaibero.data.json → longitud[].mediana,2026-09-07
 turno.mediana_max.pais,"{""es"": ""El Salvador"", ""en"": ""El Salvador"", ""pt"": ""El Salvador""}",i18n,C,parlaibero.data.json → longitud[],2026-09-07
 voz.n_sube,15,int,CALC,"cámaras cuya última década supera a la primera, en palabras",2026-09-07
+voz.mesa.min.pct,0.07122075278111833,pct,CALC,"diaries/diffusion/voz_sin_mesa/decadas.csv → mínimo por cámara y década de 1 − websin_den / web_den, con umbral 20 y sin tope",2026-12-23
+voz.mesa.max.pct,0.753879612920641,pct,CALC,"diaries/diffusion/voz_sin_mesa/decadas.csv → máximo por cámara y década de 1 − websin_den / web_den, con umbral 20 y sin tope",2026-12-23
 eventos.n_presentes,6,int,CALC,parlaibero.data.json → historicas.eventos[presente],2026-09-07
 dois.n,16,int,D,dataverse/dois.json,2026-09-07
 dois.n_v2,15,int,D,dataverse/dois.json,2026-09-07

@@ -81,7 +81,6 @@ const alternativas = APERTURAS.map((a, i) => ({ ...a, i })).filter((_, i) => i >
 
   <p class="control-rotativa contenedor no-imprimir">
     <button type="button" data-otra>{OTRA[L]}</button>
-    <span class="borrador">borrador</span>
   </p>
 </div>
 
@@ -150,9 +149,5 @@ const alternativas = APERTURAS.map((a, i) => ({ ...a, i })).filter((_, i) => i >
   .control-rotativa button {
     font: 700 var(--fs-small)/1.2 var(--display); font-stretch: 92%; color: var(--accent);
     background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 .1em; cursor: pointer;
-  }
-  .control-rotativa .borrador {
-    font: 500 .68rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--mute);
-    border: 1px solid var(--hair); border-radius: var(--radio); padding: .25em .5em;
   }
 </style>

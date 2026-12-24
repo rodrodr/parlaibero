@@ -46,6 +46,7 @@ Primera edición.
   · Corregido (2026-12-24): `/#voz`, la dirección que imprimen la cita, el PNG/SVG y el LÉAME de la figura, abre siempre
     esa apertura; antes dependía del azar. Y la figura que entra al cambiar de pregunta lleva sus notas emergentes y su
     enlace a las otras medidas.
+  · Retirada la etiqueta «borrador» junto a «Otra pregunta» (decisión del investigador, 2026-12-24). Los textos no cambian.
 - **«Infraestructura de datos», subrayada** (pedido del investigador, 2026-09-21). Inicio: la analogía del laboratorio
   y la familia (PELA-USAL · Latinobarómetro · ParlaMint · Manifesto Project, en su orden) entre la tesis y su remate.
   Metodología: la familia en la cabecera, cada proyecto con su verbo, y el apartado de ediciones abierto por la pregunta

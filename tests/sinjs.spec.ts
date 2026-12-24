@@ -63,3 +63,15 @@ for (const lang of LANGS) {
     });
   }
 }
+
+for (const lang of LANGS) {
+  test(`sin JavaScript · /${lang}/#voz enseña la misma portada que /${lang}/`, async ({ page }) => {
+    await page.goto(`${lang}/`);
+    const portada = await page.locator('main').innerHTML();
+    await page.goto('about:blank');
+    await page.goto(`${lang}/#voz`);
+    expect(await page.locator('main').innerHTML()).toBe(portada);
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('h1')).toBeVisible();
+  });
+}

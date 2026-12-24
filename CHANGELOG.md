@@ -43,6 +43,9 @@ Primera edición.
   · Deuda declarada: los textos de las doce aperturas viven en `src/config/portada.ts`, no en el copy congelado.
     Él los aceptó así; cuando se muden a `docs/02_COPY_es.md` con su clave, ese archivo desaparece.
   · Inicio pasa de 46 a 98 KB comprimidos, porque las trece viajan en la página. Aceptado.
+  · Corregido (2026-12-24): `/#voz`, la dirección que imprimen la cita, el PNG/SVG y el LÉAME de la figura, abre siempre
+    esa apertura; antes dependía del azar. Y la figura que entra al cambiar de pregunta lleva sus notas emergentes y su
+    enlace a las otras medidas.
 - **«Infraestructura de datos», subrayada** (pedido del investigador, 2026-09-21). Inicio: la analogía del laboratorio
   y la familia (PELA-USAL · Latinobarómetro · ParlaMint · Manifesto Project, en su orden) entre la tesis y su remate.
   Metodología: la familia en la cabecera, cada proyecto con su verbo, y el apartado de ediciones abierto por la pregunta

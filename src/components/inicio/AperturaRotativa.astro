@@ -10,6 +10,9 @@
  *  · Sin JavaScript se ve la primera, que es exactamente la portada de hoy. Con JavaScript, un script síncrono
  *    —colocado justo detrás, de modo que se ejecuta antes de pintar— elige una al azar y la sustituye.
  *  · El botón «Otra pregunta» permite recorrerlas a mano, que es lo que hace falta para compararlas.
+ *  · Un ANCLA manda sobre el azar: `/#voz` es la dirección que imprimen la cita, el PNG/SVG y el LÉAME de la figura, así
+ *    que abre esa apertura y ninguna otra, al llegar y también si el ancla cambia sin recargar.
+ *  · Cada cambio se anuncia con `parlaibero:apertura`: la isla de las figuras se engancha entonces a la que entra.
  */
 import Apertura from './Apertura.astro';
 import FigTermino from '../FigTermino.astro';
@@ -100,12 +103,38 @@ const alternativas = APERTURAS.map((a, i) => ({ ...a, i })).filter((_, i) => i >
       if (!nodo) return;
       hueco.replaceChildren(nodo);
       actual = i;
+      document.dispatchEvent(new CustomEvent('parlaibero:apertura'));
+    }
+    // El `id` que pide la dirección. Un ancla mal escrita no se puede descodificar: se toma tal cual y no casa con nada.
+    function ancla() {
+      var id = location.hash.slice(1);
+      try { return decodeURIComponent(id); } catch (e) { return id; }
+    }
+    // La apertura que contiene ese `id` (`#voz`, `#voz-medidas`, `#termino-empleo`…), o -1. Se busca en las propias
+    // aperturas, no en una lista aparte que habría que mantener.
+    function aperturaDe(id) {
+      if (!id) return -1;
+      if (primera && primera.querySelector('[id="' + CSS.escape(id) + '"]')) return 0;
+      for (var k = 0; k < giros.length; k++) if (giros[k].content.getElementById(id)) return k + 1;
+      return -1;
     }
     // La primera visita se abre con la primera de la lista; a partir de ahí, rota al azar. Si el navegador no
     // deja recordarlo (ventana privada, permisos), se queda en la primera: nunca falla hacia algo peor.
     var repite = false;
     try { repite = localStorage.getItem('parlaibero.portada') === '1'; localStorage.setItem('parlaibero.portada', '1'); } catch (e) {}
-    if (repite) pon(Math.floor(Math.random() * total));
+    // El ancla de una apertura va por delante. El salto hasta ella lo da el navegador: aún está leyendo la página.
+    var pedida = aperturaDe(ancla());
+    if (pedida >= 0) pon(pedida);
+    else if (repite) pon(Math.floor(Math.random() * total));
+
+    // Con la página ya leída, el navegador busca el ancla ANTES de avisar y no la encuentra: el salto se da aquí. Si la
+    // apertura ya está puesta no se toca, que volver a montarla borraría la medida o la pestaña elegidas.
+    window.addEventListener('hashchange', function () {
+      var id = ancla(), i = aperturaDe(id);
+      if (i < 0 || i === actual) return;
+      pon(i);
+      document.getElementById(id).scrollIntoView();
+    });
 
     var boton = caja.querySelector('[data-otra]');
     if (boton) boton.addEventListener('click', function () {

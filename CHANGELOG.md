@@ -13,6 +13,9 @@ Un cambio de datos sin cambio de página no sube la edición de la página, pero
 
 Primera edición.
 
+- **Herramientas · la extensión de Claude Desktop (2026-12-29).** «Instalarlo» empieza por la descarga con doble clic,
+  sin Terminal; Claude Code y los demás programas van después. El botón enlaza a la última release de `parlaibero-tools`.
+
 - Seis plantillas en español, inglés y portugués: Inicio, Países (índice y ficha por país), Metodología, Usar los
   datos, Para parlamentos y organismos, y Explorador.
 - **Explorador (copy §8, aprobada el 2026-09-21).** Quinta pestaña de la navegación. Presenta la herramienta con siete

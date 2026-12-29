@@ -1971,6 +1971,23 @@ Lo hace con un conector abierto, `parlaibero-mcp`. MCP es el estándar con el qu
 <!-- herramientas.mcp.instalar.titulo -->
 Instalarlo
 
+<!-- herramientas.mcp.instalar.desktop.titulo -->
+En Claude Desktop, sin Terminal
+
+<!-- herramientas.mcp.instalar.desktop -->
+- Descargue la extensión, para Mac o Windows.
+- Ábrala con doble clic. Si no responde, arrástrela a la ventana de Claude.
+- Pulse «Instalar» y pida, por ejemplo: «Descarga El Salvador y dime en qué año se habló más del agua en el pleno».
+
+<!-- herramientas.mcp.instalar.desktop.accion -->
+[Descargar la extensión]
+
+<!-- herramientas.mcp.instalar.desktop.nota -->
+No hace falta instalar nada más. Para actualizarla, descárguela otra vez y ábrala. Si ya tenía el conector configurado a mano, quite antes esa configuración: si no, aparecerá dos veces. En las cuentas de una organización, puede que tenga que autorizarla quien las administra.
+
+<!-- herramientas.mcp.instalar.code.titulo -->
+En Claude Code y otros programas
+
 <!-- herramientas.mcp.instalar -->
 Necesita `uv`, un instalador gratuito de Python. Después, en Claude Code, una línea:
 

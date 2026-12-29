@@ -4,6 +4,8 @@ export const ENLACES = {
   explorador: 'https://explora.parlaibero.es/',
   repositorio: 'https://github.com/rodrodr/parlaibero',
   herramientas: 'https://github.com/rodrodr/parlaibero-tools',
+  /** La extensión de Claude Desktop, siempre la de la última release: toda release de parlaibero-tools debe llevar el archivo. */
+  extension: 'https://github.com/rodrodr/parlaibero-tools/releases/latest/download/ParlaIbero.mcpb',
   erratas: 'https://github.com/rodrodr/parlaibero/issues',
   licencia: 'https://creativecommons.org/licenses/by/4.0/',
   aei: 'https://www.aei.gob.es/',

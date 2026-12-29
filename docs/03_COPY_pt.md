@@ -2214,6 +2214,28 @@ Faz isso com um conector aberto, o `parlaibero-mcp`. MCP é o padrão com que os
 <!-- herramientas.mcp.instalar.titulo -->
 Como instalar
 
+> [es] En Claude Desktop, sin Terminal
+<!-- herramientas.mcp.instalar.desktop.titulo -->
+No Claude Desktop, sem Terminal
+
+> [es] - Descargue la extensión, para Mac o Windows. - Ábrala con doble clic. Si no responde, arrástrela a la ventana de Claude. - Pulse «Instalar» y pida, por ejemplo: «Descarga El Salvador y dime en qué año se habló más del agua en el pleno».
+<!-- herramientas.mcp.instalar.desktop -->
+- Baixe a extensão, para Mac ou Windows.
+- Abra-a com dois cliques. Se nada acontecer, arraste-a para a janela do Claude.
+- Clique em “Instalar” e peça, por exemplo: “Baixe El Salvador e me diga em que ano se falou mais de água no plenário”.
+
+> [es] [Descargar la extensión]
+<!-- herramientas.mcp.instalar.desktop.accion -->
+[Baixar a extensão]
+
+> [es] No hace falta instalar nada más. Para actualizarla, descárguela otra vez y ábrala. Si ya tenía el conector configurado a mano, quite antes esa configuración: si no, aparecerá dos veces. En las cuentas de una organización, puede que tenga que autorizarla quien las administra.
+<!-- herramientas.mcp.instalar.desktop.nota -->
+Não é preciso instalar mais nada. Para atualizá-la, baixe-a de novo e abra-a. Se você já tinha configurado o conector à mão, remova antes essa configuração: caso contrário, ele aparecerá duas vezes. Nas contas de uma organização, talvez o administrador precise autorizá-la.
+
+> [es] En Claude Code y otros programas
+<!-- herramientas.mcp.instalar.code.titulo -->
+No Claude Code e em outros programas
+
 > [es] Necesita `uv`, un instalador gratuito de Python. Después, en Claude Code, una línea:  ```bash claude mcp add parlaibero -s user -- uvx parlaibero-mcp ```
 <!-- herramientas.mcp.instalar -->
 Você precisa do `uv`, um instalador gratuito de Python. Depois, no Claude Code, uma linha:

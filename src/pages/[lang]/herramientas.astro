@@ -23,6 +23,9 @@ const lang = Astro.params.lang as Lang;
 const conCodigo = (clave: string) => bloqueConCodigo(lang, clave);
 const conBotones = (clave: string, destinos: string[]) => bloqueConBotones(lang, clave, destinos);
 const otros = conBotones('herramientas.mcp.instalar.otros', [ENLACES.herramientas]);
+const extension = bloqueConBotones(lang, 'herramientas.mcp.instalar.desktop.accion', [ENLACES.extension], 'boton');
+// Los pasos van en orden: el copy los escribe como lista y aquí se numeran.
+const pasos = tBloques(lang, 'herramientas.mcp.instalar.desktop').replace(/(<\/?)ul>/g, '$1ol>');
 const noes = conBotones('herramientas.skills.noes', [ENLACES.herramientas]);
 const rotuloVer = rotulo(lang, 'herramientas.skills.ver');
 const EJEMPLOS = { uno: [1, 2, 3], varios: [4, 5, 6] } as const;
@@ -42,6 +45,11 @@ const EJEMPLOS = { uno: [1, 2, 3], varios: [4, 5, 6] } as const;
         <p set:html={t(lang, 'herramientas.mcp.como')} />
 
         <h3 set:html={t(lang, 'herramientas.mcp.instalar.titulo')} />
+        <h4 set:html={t(lang, 'herramientas.mcp.instalar.desktop.titulo')} />
+        <div class="lista"><Fragment set:html={pasos} /></div>
+        <p class="botones" set:html={extension.botones} />
+        <p class="nota" set:html={t(lang, 'herramientas.mcp.instalar.desktop.nota')} />
+        <h4 set:html={t(lang, 'herramientas.mcp.instalar.code.titulo')} />
         <div class="con-codigo"><Fragment set:html={conCodigo('herramientas.mcp.instalar')} /></div>
         <p set:html={otros.texto} />
         {otros.botones && <p class="botones" set:html={otros.botones} />}
@@ -112,6 +120,7 @@ const EJEMPLOS = { uno: [1, 2, 3], varios: [4, 5, 6] } as const;
   .portada { padding-block: clamp(2.5rem, 7vw, 6rem) clamp(1.5rem, 4vw, 3rem); }
   .portada h1 { font-size: var(--fs-h1); margin-bottom: .3em; }
   h3 { font: 700 var(--fs-h3)/1.15 var(--display); margin: 2rem 0 .6rem; }
+  h4 { font: 700 1.05rem/1.25 var(--display); margin: 1.5rem 0 .5rem; }
   .medida { max-width: var(--measure); }
   /* minmax(0, …) y min-width: 0: sin ellos, el bloque de código —que no parte líneas— ensancha la columna y la página. */
   .columnas { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
@@ -123,7 +132,7 @@ const EJEMPLOS = { uno: [1, 2, 3], varios: [4, 5, 6] } as const;
   .con-codigo :global(p) { max-width: var(--measure); }
   .con-codigo :global(pre) { margin: .6rem 0 0; font-size: .82rem; white-space: pre; }
   .botones { display: flex; flex-wrap: wrap; gap: .75rem; margin: .6rem 0 1.2rem; max-width: none; }
-  .lista :global(ul) { margin: 0; padding-left: 1.1rem; }
+  .lista :global(:is(ul, ol)) { margin: 0; padding-left: 1.1rem; }
   .lista :global(li) { margin-bottom: .45em; max-width: var(--measure); }
   .noes { margin-top: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--ink); font-style: italic; }
 
